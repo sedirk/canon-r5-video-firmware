@@ -1,0 +1,416 @@
+{
+  "target": "Original Canon EOS R5 2.2.1",
+  "release": "v1.0.0",
+  "extension_sha256": "c75c7d6147a6e4f271bd5d4ac79811f47ef3ab0336e6bb09c878451313acfca6",
+  "mp4": {
+    "file_bytes": 105111117492,
+    "tracks": [
+      {
+        "handler": "vide",
+        "sample_entry": "avc1",
+        "samples": 215788,
+        "timescale": 60000,
+        "decode_ticks": 216003788,
+        "chunks": 215788,
+        "payload_bytes": 104385177460,
+        "payload_mbps": 231.962993,
+        "index_rows": {
+          "stsz": 215788,
+          "stts": 1,
+          "stsc": 1,
+          "co64": 215788,
+          "ctts": 143859,
+          "stss": 7193,
+          "sdtp": 215788
+        },
+        "index_row_bytes": 3984908,
+        "index_boxes_bytes": 3985020,
+        "stbl_bytes": 3985224,
+        "stbl_free_bytes": 0,
+        "presentation": {
+          "frames": 215788,
+          "edit_media_ticks": 1001,
+          "first_pts": 0,
+          "last_pts": 216002787,
+          "step_ticks": 1001,
+          "contiguous": true,
+          "first_sync_one_based": 1,
+          "last_sync_one_based": 215761,
+          "sync_frame_spacings": [
+            30
+          ]
+        }
+      },
+      {
+        "handler": "soun",
+        "sample_entry": "twos",
+        "samples": 172803030,
+        "timescale": 48000,
+        "decode_ticks": 172803030,
+        "chunks": 7193,
+        "payload_bytes": 691212120,
+        "payload_mbps": 1.536,
+        "index_rows": {
+          "stsz": 0,
+          "stts": 1,
+          "stsc": 2,
+          "co64": 7193
+        },
+        "index_row_bytes": 57576,
+        "index_boxes_bytes": 57644,
+        "stbl_bytes": 57704,
+        "stbl_free_bytes": 0
+      },
+      {
+        "handler": "tmcd",
+        "sample_entry": "tmcd",
+        "samples": 215788,
+        "timescale": 60000,
+        "decode_ticks": 216003788,
+        "chunks": 7193,
+        "payload_bytes": 863152,
+        "payload_mbps": 0.001918,
+        "index_rows": {
+          "stsz": 0,
+          "stts": 1,
+          "stsc": 2,
+          "co64": 7193
+        },
+        "index_row_bytes": 57576,
+        "index_boxes_bytes": 57644,
+        "stbl_bytes": 57702,
+        "stbl_free_bytes": 0
+      }
+    ],
+    "checked_chunks": 230174,
+    "all_chunks_in_mdat_and_nonoverlapping": true,
+    "index_row_bytes": 4100060,
+    "index_row_bytes_per_video_second": 1138.885583,
+    "index_boxes_bytes": 4100308,
+    "stbl_bytes": 4100630,
+    "video_minus_audio_microseconds": 8.333333,
+    "moov_bytes": 4194276,
+    "direct_moov_free_bytes": 24937,
+    "top_level": {
+      "ftyp": [
+        28
+      ],
+      "moov": [
+        4194276
+      ],
+      "mdat": [
+        105106923188
+      ]
+    },
+    "mdat_box_start": 4194304,
+    "mdat_payload_start": 4194320,
+    "ftyp_plus_moov_without_direct_free": 4169367
+  },
+  "scan": {
+    "file_bytes": 105111117492,
+    "all_bytes_read": true,
+    "sample_framing_checked": 215788,
+    "idr_and_sync_table_match": 7193,
+    "picture_slice_counts": {
+      "8": 215788
+    },
+    "counts": {
+      "timecode_samples": 215788,
+      "pcm_sample_pairs": 172803030,
+      "nal_5": 57544,
+      "nal_1": 1668760
+    },
+    "timecode_deltas": {
+      "1": 215787
+    },
+    "scope": "Full file read and sample framing, no pixel decoding in this scan."
+  },
+  "decode": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "profile": "High",
+        "codec_type": "video",
+        "width": 4096,
+        "height": 2160,
+        "pix_fmt": "yuvj420p",
+        "level": 52,
+        "color_range": "pc",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "60000/1001",
+        "avg_frame_rate": "60000/1001",
+        "start_pts": 0,
+        "duration_ts": 216003788,
+        "duration": "3600.063133",
+        "bit_rate": "231962993",
+        "nb_frames": "215788"
+      },
+      {
+        "index": 1,
+        "codec_name": "pcm_s16be",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_pts": 0,
+        "duration_ts": 172803030,
+        "duration": "3600.063125",
+        "bit_rate": "1536000",
+        "nb_frames": "172803030"
+      },
+      {
+        "index": 2,
+        "codec_type": "data",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "60000/1001",
+        "start_pts": 0,
+        "duration_ts": 216003788,
+        "duration": "3600.063133",
+        "bit_rate": "1918",
+        "nb_frames": "215788"
+      }
+    ],
+    "format": {
+      "duration": "3600.063133",
+      "bit_rate": "233576164"
+    },
+    "windows": [
+      {
+        "window": "0%3",
+        "frames": 180,
+        "frames_by_type": {
+          "B": 120,
+          "I": 6,
+          "P": 54
+        },
+        "first_frame_zero_based": 0,
+        "last_frame_zero_based": 179,
+        "start_seconds": 0,
+        "end_seconds": 3.003,
+        "audio_start_sample": 0,
+        "audio_end_exclusive": 144144,
+        "packet_range": [
+          4290716,
+          92397600
+        ],
+        "av_ticks_contiguous": true
+      },
+      {
+        "window": "140%154",
+        "frames": 840,
+        "frames_by_type": {
+          "B": 560,
+          "I": 28,
+          "P": 252
+        },
+        "first_frame_zero_based": 8370,
+        "last_frame_zero_based": 9209,
+        "start_seconds": 139.6395,
+        "end_seconds": 153.6535,
+        "audio_start_sample": 6701200,
+        "audio_end_exclusive": 7375368,
+        "packet_range": [
+          4081976552,
+          4490635092
+        ],
+        "av_ticks_contiguous": true
+      },
+      {
+        "window": "898%902",
+        "frames": 240,
+        "frames_by_type": {
+          "B": 160,
+          "I": 8,
+          "P": 72
+        },
+        "first_frame_zero_based": 53820,
+        "last_frame_zero_based": 54059,
+        "start_seconds": 897.897,
+        "end_seconds": 901.901,
+        "audio_start_sample": 43097560,
+        "audio_end_exclusive": 43291248,
+        "packet_range": [
+          26219908644,
+          26336369680
+        ],
+        "av_ticks_contiguous": true
+      },
+      {
+        "window": "1796%1805",
+        "frames": 540,
+        "frames_by_type": {
+          "B": 360,
+          "I": 18,
+          "P": 162
+        },
+        "first_frame_zero_based": 107640,
+        "last_frame_zero_based": 108179,
+        "start_seconds": 1795.794,
+        "end_seconds": 1804.803,
+        "audio_start_sample": 86196616,
+        "audio_end_exclusive": 86630544,
+        "packet_range": [
+          52434605852,
+          52697194832
+        ],
+        "av_ticks_contiguous": true
+      },
+      {
+        "window": "2698%2702",
+        "frames": 240,
+        "frames_by_type": {
+          "B": 160,
+          "I": 8,
+          "P": 72
+        },
+        "first_frame_zero_based": 161700,
+        "last_frame_zero_based": 161939,
+        "start_seconds": 2697.695,
+        "end_seconds": 2701.699,
+        "audio_start_sample": 129487864,
+        "audio_end_exclusive": 129681552,
+        "packet_range": [
+          78766088356,
+          78882559632
+        ],
+        "av_ticks_contiguous": true
+      },
+      {
+        "window": "3595%",
+        "frames": 328,
+        "frames_by_type": {
+          "B": 218,
+          "I": 11,
+          "P": 99
+        },
+        "first_frame_zero_based": 215460,
+        "last_frame_zero_based": 215787,
+        "start_seconds": 3594.591,
+        "end_seconds": 3600.063133,
+        "audio_start_sample": 172538872,
+        "audio_end_exclusive": 172803030,
+        "packet_range": [
+          104951132260,
+          105110388628
+        ],
+        "av_ticks_contiguous": true
+      }
+    ],
+    "decoded_frames": 2368,
+    "decoded_audio_pairs": 1903774
+  },
+  "decode_scope": "FFprobe with -err_detect explode, frames read only for the listed windows. Exact video PTS step and PCM clock checked in each window. No full-picture decode or subjective quality test.",
+  "observer": {
+    "automatic_stop": true,
+    "in_camera_playback": true,
+    "overlay_status_at_4k": "not verified"
+  },
+  "eight_k_container_only": {
+    "file_bytes": 235240286112,
+    "tracks": [
+      {
+        "handler": "vide",
+        "sample_entry": "hvc1",
+        "samples": 119660,
+        "timescale": 30000,
+        "decode_ticks": 119779660,
+        "chunks": 119660,
+        "payload_bytes": 234453870454,
+        "payload_mbps": 469.770318,
+        "index_rows": {
+          "stsz": 119660,
+          "stts": 1,
+          "stsc": 1,
+          "co64": 119660,
+          "ctts": 79773,
+          "stss": 7978,
+          "sdtp": 119660
+        },
+        "index_row_bytes": 2225696,
+        "index_boxes_bytes": 2225808,
+        "stbl_bytes": 2226130,
+        "stbl_free_bytes": 0,
+        "presentation": {
+          "frames": 119660,
+          "edit_media_ticks": 1001,
+          "first_pts": 0,
+          "last_pts": 119778659,
+          "step_ticks": 1001,
+          "contiguous": true,
+          "first_sync_one_based": 1,
+          "last_sync_one_based": 119656,
+          "sync_frame_spacings": [
+            15
+          ]
+        }
+      },
+      {
+        "handler": "soun",
+        "sample_entry": "twos",
+        "samples": 191647456,
+        "timescale": 48000,
+        "decode_ticks": 191647456,
+        "chunks": 7978,
+        "payload_bytes": 766589824,
+        "payload_mbps": 1.536,
+        "index_rows": {
+          "stsz": 0,
+          "stts": 1,
+          "stsc": 2,
+          "co64": 7978
+        },
+        "index_row_bytes": 63856,
+        "index_boxes_bytes": 63924,
+        "stbl_bytes": 63984,
+        "stbl_free_bytes": 0
+      },
+      {
+        "handler": "tmcd",
+        "sample_entry": "tmcd",
+        "samples": 119660,
+        "timescale": 30000,
+        "decode_ticks": 119779660,
+        "chunks": 7978,
+        "payload_bytes": 478640,
+        "payload_mbps": 0.000959,
+        "index_rows": {
+          "stsz": 0,
+          "stts": 1,
+          "stsc": 2,
+          "co64": 7978
+        },
+        "index_row_bytes": 63856,
+        "index_boxes_bytes": 63924,
+        "stbl_bytes": 63982,
+        "stbl_free_bytes": 0
+      }
+    ],
+    "checked_chunks": 135616,
+    "all_chunks_in_mdat_and_nonoverlapping": true,
+    "index_row_bytes": 2353408,
+    "index_row_bytes_per_video_second": 589.4343,
+    "index_boxes_bytes": 2353656,
+    "stbl_bytes": 2354096,
+    "video_minus_audio_microseconds": 0,
+    "moov_bytes": 2621412,
+    "direct_moov_free_bytes": 198607,
+    "top_level": {
+      "ftyp": [
+        28
+      ],
+      "moov": [
+        2621412
+      ],
+      "mdat": [
+        235237664672
+      ]
+    },
+    "mdat_box_start": 2621440,
+    "mdat_payload_start": 2621456,
+    "ftyp_plus_moov_without_direct_free": 2422833
+  }
+}

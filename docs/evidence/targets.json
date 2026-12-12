@@ -1,0 +1,64 @@
+{
+  "profile": "single_uhd120_display",
+  "upstream": "623ddf2adfc260bb100470fb0a983bb2416e534a",
+  "image": {
+    "bytes": 48576,
+    "footer_offset": 48568,
+    "footer_magic": "0xe12fff13",
+    "xor_u32_le": "0x0",
+    "sha256": "c75c7d6147a6e4f271bd5d4ac79811f47ef3ab0336e6bb09c878451313acfca6"
+  },
+  "uhd_trial": {
+    "destination": "single primary A, exFAT",
+    "cluster_bytes": 524288,
+    "mp4_workspace_per_bank": 8388608,
+    "mp4_video_entries": 224000,
+    "mp4_pcm_chunks": 22875,
+    "mp4_ctts_rows": 224000,
+    "mp4": "IPB standard SDR 8-bit, stereo LPCM 48 kHz 16-bit",
+    "deadline_ms": {
+      "FHD AVC 23.98": 7200000,
+      "FHD AVC 25": 7200000,
+      "FHD AVC 29.97": 7200000,
+      "FHD AVC 50": 3600000,
+      "FHD AVC 59.94": 3600000,
+      "4K UHD AVC 23.98": 7200000,
+      "4K UHD AVC 25": 7200000,
+      "4K UHD AVC 29.97": 7200000,
+      "4K UHD AVC 50": 3600000,
+      "4K UHD AVC 59.94": 3600000,
+      "4K DCI AVC 23.98": 7200000,
+      "4K DCI AVC 24": 7200000,
+      "4K DCI AVC 25": 7200000,
+      "4K DCI AVC 29.97": 7200000,
+      "4K DCI AVC 50": 3600000,
+      "4K DCI AVC 59.94": 3600000,
+      "8K UHD HEVC 23.98": 7200000,
+      "8K UHD HEVC 25": 7200000,
+      "8K UHD HEVC 29.97": 7200000,
+      "8K DCI HEVC 23.98": 7200000,
+      "8K DCI HEVC 24": 7200000,
+      "8K DCI HEVC 25": 7200000,
+      "8K DCI HEVC 29.97": 7200000,
+      "8K RAW 29.97": 3600000,
+      "8K RAW Light 29.97": 3600000
+    }
+  },
+  "recording_rates": [
+    "23.98p",
+    "24p",
+    "25p",
+    "29.97p",
+    "50p",
+    "59.94p"
+  ],
+  "recording_policy": "CFexpress single file: per-mode deadline or earlier normal close on resource or progress limits",
+  "playback_limit_frames": {
+    "23.98p": 216000,
+    "24p": 216000,
+    "25p": 216000,
+    "29.97p": 224000,
+    "50p": 216000,
+    "59.94p": 224000
+  }
+}

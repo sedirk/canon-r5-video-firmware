@@ -1,0 +1,34 @@
+{
+  "scope": "Aggregate FHD AVC/PCM sample-table row counts. No footage, device IDs or full headers. The guard is a projection for the earlier SD header budget.",
+  "2997": {
+    "vide": {
+      "stsz": 106069,
+      "ctts": 70713,
+      "stss": 7072
+    },
+    "soun": {
+      "co64": 7072,
+      "stsc": 2
+    },
+    "tmcd": {
+      "co64": 7072
+    },
+    "rate": "30000/1001"
+  },
+  "5994": {
+    "vide": {
+      "stsz": 107840,
+      "ctts": 71893,
+      "stss": 3595
+    },
+    "soun": {
+      "co64": 3595,
+      "stsc": 2
+    },
+    "tmcd": {
+      "co64": 3595
+    },
+    "rate": "60000/1001",
+    "first_header_guard_frame": 186258
+  }
+}

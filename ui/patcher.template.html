@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>EOS R5 · 启动文件生成器</title>
+<style>
+:root{--paper:#f5f5f2;--ink:#1a1c1e;--muted:#5d6268;--line:#dedfdc;--red:#b72432;--green:#11614e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+button{appearance:none;border:0;font:inherit;color:inherit;background:none;cursor:pointer;padding:0}
+button:disabled{cursor:default}
+button:focus-visible,code:focus-visible{outline:3px solid #186ec9;outline-offset:4px}
+button:not(:disabled):active{transform:translateY(1px)}
+svg{display:block;flex:none}
+h1,h2,p,figure{margin:0}
+[hidden]{display:none!important}
+.wrap{width:min(1096px,92%);margin:auto}
+header{border-bottom:1px solid var(--line)}
+header .wrap,.identity,.actions,.offline,.switch,.section-heading,.file-spec,.file-state,.save,footer,.footer-note{
+  display:flex;align-items:center
+}
+header .wrap,.section-heading,footer{justify-content:space-between}
+header .wrap{min-height:76px;gap:12px}
+.identity{gap:11px}
+.identity strong{font-size:18px;letter-spacing:-.045em;white-space:nowrap}
+.version,.tag,.file-spec,code,.readout{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace}
+.version{font-size:12px;color:var(--muted);letter-spacing:.03em}
+.actions{gap:24px}
+.offline{gap:7px;font-size:13px;color:#355c51}
+.offline::before{content:"";width:7px;height:7px;border-radius:50%;background:#278165}
+.switch{padding:3px;background:#e8e9e6;border-radius:10px}
+.switch button{border-radius:7px;font-weight:600;font-size:13px;padding:6px 12px;color:var(--muted)}
+.switch button[aria-pressed="true"]{background:white;color:var(--ink);box-shadow:0 1px 3px #0001}
+.intro{padding:clamp(26px,4.5vw,53px) 0 28px}
+.tag{display:flex;gap:10px;align-items:center;text-transform:uppercase;font-size:12px;font-weight:650;color:var(--red);letter-spacing:.08em}
+.tag::before{content:"";height:2px;width:24px;background:currentColor}
+h1{font-size:clamp(30px,4vw,46px);font-weight:690;line-height:1.18;letter-spacing:-.045em;margin:13px 0 12px}
+.intro p{font-size:16px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:22px;align-items:start}
+.card{background:white;border:1px solid var(--line);border-radius:20px;box-shadow:0 5px 16px #16212104;overflow:hidden}
+.builder,.guide{padding:clamp(20px,2.7vw,32px)}
+.section-heading{gap:8px;flex-wrap:wrap}
+h2{font-size:19px;line-height:1.4;letter-spacing:-.03em;font-weight:660}
+.file-spec{gap:8px;font-size:12px;color:var(--muted)}
+.file-spec::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+.reset{font-size:13px;text-decoration:underline;text-underline-offset:3px;color:var(--muted)}
+.drop{margin-top:19px;position:relative}
+#choose{width:100%;min-height:183px;padding:20px 18px;border:1.5px dashed #b6bbbc;background:#fafaf9;border-radius:13px;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:8px}
+#choose:not(:disabled):hover,.drop.over #choose{background:#f0f4f3;border-color:#527c6c}
+.document{color:#384048;width:40px;height:40px}
+#file-title{max-width:100%;font-size:16px;font-weight:620;overflow-wrap:anywhere}
+#file-action{font-size:14px;color:#474f54;text-decoration:underline;text-underline-offset:3px}
+.file-state{gap:8px;color:var(--muted);font-size:13px;line-height:1.55;margin:14px 0}
+.file-state::before{content:"";width:7px;height:7px;flex:none;border-radius:50%;background:currentColor}
+#detail{overflow-wrap:anywhere;font:12px/1.5 ui-monospace,Consolas,monospace;color:#82232e;padding:10px 13px;background:#fdf1f1;border-radius:9px;margin-bottom:14px}
+[data-state="ready"] .file-state,[data-state="ready"] .document{color:var(--green)}
+[data-state="ready"] #choose{background:#f3f9f6;border-color:#77ab95}
+[data-state="error"] .file-state,[data-state="error"] .document{color:var(--red)}
+[data-state="error"] #choose{border-color:#bf7d85}
+[data-state="busy"] #file-action{text-decoration:none}
+[data-state="busy"] .file-state::before{background:transparent;box-sizing:border-box;border:2px solid #c8c8c8;border-top-color:var(--ink);width:14px;height:14px;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){[data-state="busy"] .file-state::before{animation:none}}
+.output{padding-top:21px;border-top:1px solid var(--line);margin-top:20px}
+.save{width:100%;min-height:51px;background:var(--ink);color:white;justify-content:center;gap:10px;font-weight:620;border-radius:11px;margin-top:13px}
+.save:disabled{background:#e9eae8;color:#656a70}
+.save:hover:not(:disabled){background:#383c41}
+.checksum{margin-top:18px;color:var(--muted);font-size:12px}
+code{display:block;user-select:all;overflow-wrap:anywhere;color:#41484e;margin-top:4px;font-size:12px}
+.view{background:#15191e;color:white}
+.view svg{width:100%;height:auto}
+.view figcaption{font-size:13px;line-height:1.5;padding:12px 21px 15px;color:#edf0f0}
+.guide{padding-top:21px;padding-bottom:23px}
+.guide h2{font-size:17px}
+ol{list-style:none;counter-reset:steps;margin:15px 0 0;padding:0;display:grid;gap:13px}
+li{display:flex;gap:12px;counter-increment:steps;color:#484f53;font-size:14px;line-height:1.55}
+li::before{content:counter(steps);display:grid;place-items:center;border-radius:50%;background:var(--paper);width:22px;height:22px;flex:none;font-size:12px;font-weight:650}
+.notice{margin:20px 0 0;display:flex;gap:12px;align-items:flex-start;padding:16px 18px;border:1px solid #e5d8c4;border-radius:13px;background:#fcf8f1;color:#674a23;font-size:14px}
+.notice svg{margin-top:1px}
+footer{font-size:12px;color:var(--muted);gap:14px;padding:24px 0 34px;flex-wrap:wrap}
+.footer-note{gap:7px}
+@media(max-width:800px){
+ .wrap{max-width:610px}
+ .grid{grid-template-columns:1fr;gap:16px}
+ .offline{display:none}
+ .intro{padding:27px 1px 21px}
+ header .wrap{min-height:65px}
+ .intro p{font-size:15px}
+ .view svg{max-height:212px}
+ .view figcaption{text-align:center}
+}
+@media(max-width:460px){
+ .identity{gap:7px}
+ .identity strong{font-size:16px}
+ .identity svg{width:28px}
+ .switch button{padding:6px 9px}
+ .version{font-size:11px}
+ .builder,.guide{padding:19px 17px}
+ .card{border-radius:16px}
+ .tag{letter-spacing:0;font-size:11px}
+ h2{font-size:17px}
+ #choose{min-height:166px}
+ .file-spec{font-size:11px}
+ .notice{padding:14px}
+ footer{gap:6px}
+}
+</style>
+</head>
+<body data-state="idle">
+<header>
+  <div class="wrap">
+    <div class="identity">
+      <svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34">
+        <rect width="34" height="34" fill="#191c20" rx="9"/>
+        <circle cx="24" cy="10" r="3" fill="#ff515f"/>
+        <path d="M8 23v-6m4 6V10m4 13v-9m4 9v-5m4 5v-7" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <strong>R5 Video</strong><span class="version">v1.0.0</span>
+    </div>
+    <div class="actions">
+      <span class="offline" data-i="offline">本地离线运行</span>
+      <div class="switch" role="group" aria-label="语言 / Language">
+        <button id="lang-zh" type="button" aria-pressed="true" lang="zh-CN">中文</button>
+        <button id="lang-en" type="button" aria-pressed="false" lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <div class="tag" data-i="model">仅限初代 EOS R5 · 原厂固件 2.2.1</div>
+    <h1 data-i="title">生成 SD 卡启动文件</h1>
+    <p data-i="intro">录制时保留原厂直方图和电子水平仪，延长支持档位的单文件录制时间。</p>
+  </div>
+  <noscript>此工具需要 JavaScript。 · JavaScript is required to use this tool.</noscript>
+  <div class="grid">
+    <section class="card builder" aria-labelledby="source-title">
+      <div class="section-heading">
+        <h2 id="source-title" data-i="source">机身主 ROM</h2>
+        <button class="reset" type="button" id="reset" hidden data-i="clear">清除文件</button>
+        <span class="file-spec" id="spec">64 MiB · BIN</span>
+      </div>
+      <input id="rom" type="file" accept=".bin,.BIN" hidden>
+      <div id="drop" class="drop">
+        <button type="button" id="choose" aria-describedby="status" disabled>
+          <svg class="document" aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M11 4h12l9 9v19a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4ZM23 4v9h9"/>
+            <g id="upload-mark"><path d="M19.5 29V18m-4.5 4.5 4.5-4.5 4.5 4.5"/></g>
+            <path id="ok-mark" d="m13.5 23 4 4 8-8" style="display:none"/>
+          </svg>
+          <bdi id="file-title">拖放主 ROM 到这里</bdi>
+          <span id="file-action">或点击选择文件</span>
+        </button>
+      </div>
+      <div id="status" role="status" aria-live="polite" aria-atomic="true" class="file-state"></div>
+      <p id="detail" lang="en" hidden></p>
+      <section class="output" aria-labelledby="output-title">
+        <div class="section-heading">
+          <h2 id="output-title" data-i="output">启动文件</h2>
+          <span class="file-spec" data-i="bytes">48,576 字节</span>
+        </div>
+        <button type="button" id="download" class="save" disabled>
+          <svg width="19" height="19" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M10 2v10m-4-4 4 4 4-4M3 13v3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3"/>
+          </svg>
+          <span data-i="download">下载 AUTOEXEC.BIN</span>
+        </button>
+        <div class="checksum">
+          <span data-i="expected">启动文件预期 SHA-256</span>
+          <code tabindex="0">c75c7d6147a6e4f271bd5d4ac79811f47ef3ab0336e6bb09c878451313acfca6</code>
+        </div>
+      </section>
+    </section>
+    <aside class="card">
+      <figure class="view">
+        <svg viewBox="0 0 440 184" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop stop-color="#172435"/><stop offset=".46" stop-color="#52677a"/><stop offset=".78" stop-color="#e1b49b"/><stop offset="1" stop-color="#927775"/>
+            </linearGradient>
+            <linearGradient id="ridge" x2="0" y2="1">
+              <stop stop-color="#35475a"/><stop offset="1" stop-color="#1c2838"/>
+            </linearGradient>
+          </defs>
+          <rect width="440" height="184" fill="url(#sky)"/>
+          <circle cx="307" cy="65" r="12" fill="#ffecc8"/>
+          <path d="M0 109 58 78 82 93 130 73 167 94 181 91 223 107 271 88 286 94 301 89 316 94 387 57 440 75V184H0" fill="#586070"/>
+          <path d="M0 60 50 81 76 70 84 76 94 74 120 92 134 90 196 118 223 114 278 133 358 91 394 105 440 92V184H0" fill="url(#ridge)"/>
+          <path d="M0 130 51 112 103 134 135 125 182 140 196 138 217 149 250 126 267 119 282 120 330 95 355 98 416 70 440 65V184H0" fill="#17202c"/>
+          <path d="M0 158 48 134 89 132 110 142 164 150 187 158 232 164 280 150 316 127 373 121 416 99 440 95V184H0" fill="#10181d"/>
+          <g fill="none" stroke="#fff" stroke-opacity=".74" stroke-width="1.4">
+            <path d="M17 29V16h13m380 0h13v13M17 155v13h13m380 0h13v-13"/>
+            <path d="M145 91h18m114 0h18M220 77v7m0 14v7"/>
+          </g>
+          <g fill="none" stroke="#8bffc8" stroke-width="2.3">
+            <path d="M164 91h48m16 0h48"/><circle cx="220" cy="91" r="7"/>
+          </g>
+          <g fill="white" font-family="Consolas,monospace" font-size="12" font-weight="600">
+            <circle cx="39" cy="29" r="4.5" fill="#ff5357"/><text x="50" y="33">REC</text>
+            <text x="403" y="33" text-anchor="end">FHD  29.97p</text>
+            <text x="35" y="157">00:58:59</text>
+          </g>
+          <g transform="translate(292 111)">
+            <rect width="112" height="44" rx="2" fill="#070d14" fill-opacity=".76" stroke="#c6d1d9" stroke-opacity=".6"/>
+            <path d="M28 0v44M56 0v44M84 0v44M0 22h112" stroke="#bbb" opacity=".3"/>
+            <path d="M2 42V36l4-9 3 1 4-14 3-4 3 6 3-8 3 1 1-5 3 11 2-1 5 15 2-3 3 4 5-7 3 3 1-5 2 4 4-7 3 8 3-1 2 5 4-1 2 5 6-4 6 6 4-5 5 5 3-1 4 3 3-1 4 3 4-3 2 5Z" fill="#e5ebee"/>
+          </g>
+        </svg>
+        <figcaption data-i="preview">FHD 录制显示示意图。4K DCI 59.94p 已单独验证一小时长录。</figcaption>
+      </figure>
+      <div class="guide">
+        <h2 data-i="before">使用前确认</h2>
+        <ol>
+          <li data-i="require">使用本人机身导出的主 ROM。R5 C、R5 Mark II 和官网 .FIR 升级包均不适用。</li>
+          <li data-i="sd">机身须已启用 BootDisk，SD 卡须已制成启动卡。备份卡上原有启动文件，再将下载的 AUTOEXEC.BIN 放入 SD 卡根目录。</li>
+          <li data-i="cf">用 SD 卡启动，短片记录和回放选择 ① CFexpress。先用非重要素材试录并检查片尾。</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+  <div class="notice">
+    <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+      <circle cx="10" cy="10" r="8"/><path d="M10 5v6m0 2v2"/>
+    </svg>
+    <p data-i="risk">非官方扩展。过热、供电不足或写卡异常可能中断录制并损坏文件。回退时先关机，等读写灯熄灭后取出启动卡，换用普通卡或恢复已备份的启动文件。机身 BootDisk 设置会保留。</p>
+  </div>
+  <footer>
+    <span class="footer-note">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35">
+        <rect x="2.5" y="6.5" width="11" height="8" rx="1.5"/><path d="M5 6V4.5a3 3 0 1 1 6 0V6M8 9v3"/>
+      </svg>
+      <span data-i="privacy">仅在浏览器内处理，不上传 ROM，不自动写卡。</span>
+    </span>
+    <span data-i="footer">请勿公开分享 ROM 或生成的启动文件。</span>
+  </footer>
+</main>
+<script>
+/*__EOS_ENGINE__*/
+</script>
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const en = {
+    offline: "Works offline", model: "Original EOS R5 · Canon firmware 2.2.1 only",
+    title: "Build your SD boot file",
+    intro: "Keep the native histogram and electronic level visible during recording and extend single-file recording in supported modes.",
+    source: "Main camera ROM", clear: "Clear file", output: "Boot file", bytes: "48,576 bytes",
+    download: "Download AUTOEXEC.BIN", expected: "Expected SHA-256 of the boot file",
+    preview: "FHD overlay illustration. One hour of 4K DCI 59.94p recording was tested separately.",
+    before: "Before you start",
+    require: "Use the main ROM from your own original R5. R5 C, R5 Mark II and Canon .FIR updates are unsupported.",
+    sd: "BootDisk must already be enabled on the camera. Use a prepared bootable SD card. Back up any previous boot file before copying AUTOEXEC.BIN to the root of the SD card.",
+    cf: "Boot from SD. Select ① CFexpress for movie recording and playback. Test with noncritical footage and check the end of the clip.",
+    risk: "Unofficial extension. Heat, loss of power or card errors can interrupt recording and damage files. To roll back, power off, wait for the access light to go out, then remove the boot card. Use a regular card or restore the previous boot file. BootDisk remains enabled.",
+    privacy: "Processed locally in your browser. No uploads or automatic card writes.",
+    footer: "Keep your ROM and generated boot file private.",
+    browserTitle: "EOS R5 · SD boot file builder", drop: "Drop your main ROM here",
+    choose: "or click to select a file", another: "Select another file", working: "Processing locally…",
+    idle: "Selecting a file starts the local checks and build.", busy: "Checking the ROM and building the boot file…",
+    ready: "Checks passed. Your boot file is ready to download.",
+    one: "Select one main ROM file at a time.",
+    fir: "A .FIR update cannot be used. Select your own 64 MiB main ROM.",
+    size: "Incorrect file size. The main ROM must be exactly 67,108,864 bytes.",
+    read: "The file could not be read. Check access or try a local copy.",
+    engine: "This template has no working engine. Open the complete release HTML file.",
+    invalid: "Validation or build failed. Check the model, firmware version and main ROM.",
+    outputError: "Incorrect output size. Download blocked."
+  };
+  const zh = Object.fromEntries(Array.from(document.querySelectorAll("[data-i]"), el => [el.dataset.i,el.textContent]));
+  Object.assign(zh,{
+    browserTitle: document.title, drop: "拖放主 ROM 到这里", choose: "或点击选择文件",
+    another: "重新选择文件", working: "正在本地处理…", idle: "选择文件后自动在本地校验并生成。",
+    busy: "正在校验 ROM 并生成启动文件…", ready: "校验通过，启动文件已可下载。",
+    one: "一次只选一个主 ROM 文件。", fir: "无法使用 .FIR 升级包。请选择本人机身导出的 64 MiB 主 ROM。",
+    size: "文件大小不符。主 ROM 应为 67,108,864 字节。", read: "读取失败。请检查文件权限，或从电脑本地重新选择。",
+    engine: "此模板未装入可用的生成器，请打开完整发行版 HTML 文件。",
+    invalid: "校验或生成失败，请核对机型、固件版本及主 ROM。", outputError: "输出大小异常，已禁止下载。"
+  });
+  let lang = /^zh\b/i.test(navigator.language) ? "zh" : "en";
+  let phase = "idle", message = "idle", filename = "", detail = "", output = null;
+  function render() {
+    const text = lang === "zh" ? zh : en;
+    const busy = phase === "busy", ready = phase === "ready";
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    document.title = text.browserTitle;
+    document.body.dataset.state = phase;
+    document.querySelectorAll("[data-i]").forEach(el => {el.textContent = text[el.dataset.i];});
+    for (const id of ["zh","en"]) $("lang-"+id).setAttribute("aria-pressed", String(id === lang));
+    $("choose").disabled = busy;
+    $("rom").disabled = busy;
+    $("reset").hidden = busy || phase === "idle";
+    $("spec").hidden = !$("reset").hidden;
+    $("download").disabled = !ready || !output;
+    $("upload-mark").style.display = ready ? "none" : "";
+    $("ok-mark").style.display = ready ? "" : "none";
+    $("file-title").textContent = filename || text.drop;
+    $("file-action").textContent = busy ? text.working : filename ? text.another : text.choose;
+    $("status").textContent = text[message];
+    $("detail").textContent = detail;
+    $("detail").hidden = !detail;
+  }
+  function change(state, key=state, extra="") {
+    phase = state;
+    message = key;
+    detail = extra;
+    if (state !== "ready") output = null;
+    render();
+  }
+  async function select(files) {
+    if (phase === "busy") return;
+    const file = files.length === 1 ? files[0] : null;
+    filename = file ? file.name : "";
+    if (!file) return change("error","one");
+    if (/\.fir$/i.test(file.name)) return change("error","fir");
+    if (file.size !== 64 * 1024 * 1024) return change("error","size");
+    if (typeof buildImage !== "function") return change("error","engine");
+    change("busy");
+    let input;
+    try {
+      input = new Uint8Array(await file.arrayBuffer());
+    } catch {
+      return change("error","read");
+    }
+    if (input.byteLength !== file.size) return change("error","read");
+    try {
+      const result = await buildImage(input);
+      if (!(result instanceof Uint8Array) || result.byteLength !== 48576) return change("error","outputError");
+      output = new Blob([result], {type:"application/octet-stream"});
+      change("ready");
+    } catch (err) {
+      change("error","invalid",String(err instanceof Error ? err.message : err).slice(0,512));
+    }
+  }
+  for (const id of ["zh","en"]) $("lang-"+id).onclick = () => {lang = id; render();};
+  $("choose").onclick = () => $("rom").click();
+  $("rom").onchange = event => {
+    const files = Array.from(event.target.files);
+    event.target.value = "";
+    if (files.length) select(files);
+  };
+  $("reset").onclick = () => {
+    if (phase === "busy") return;
+    filename = "";
+    $("rom").value = "";
+    change("idle");
+    $("choose").focus();
+  };
+  const drop = $("drop");
+  for (const event of ["dragover","drop"]) window.addEventListener(event, e => e.preventDefault());
+  drop.ondragover = event => {
+    event.preventDefault();
+    if (phase === "busy") return;
+    event.dataTransfer.dropEffect = "copy";
+    drop.classList.add("over");
+  };
+  drop.ondragleave = event => {if (!drop.contains(event.relatedTarget)) drop.classList.remove("over");};
+  drop.ondrop = event => {
+    event.preventDefault();
+    drop.classList.remove("over");
+    select(Array.from(event.dataTransfer.files));
+  };
+  $("download").onclick = () => {
+    if (phase !== "ready" || !output) return;
+    const url = URL.createObjectURL(output);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "AUTOEXEC.BIN";
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
+  };
+  render();
+})();
+</script>
+</body>
+</html>
