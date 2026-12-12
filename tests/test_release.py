@@ -1,7 +1,8 @@
 """Run without a ROM, a camera or an ARM toolchain."""
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 import base64
 import hashlib
+import html
 import json
 from pathlib import Path
 import re
@@ -15,6 +16,13 @@ import r5_build as builder
 
 
 class ReleaseTests(unittest.TestCase):
+    def test_offline_license(self):
+        page = (ROOT/make_patcher.NAME).read_text(encoding="utf-8")
+        license_text = (ROOT/"LICENSE").read_text(encoding="utf-8")
+        self.assertIn("Version 3, 29 June 2007", license_text)
+        self.assertIn("SPDX-License-Identifier: GPL-3.0-or-later", page)
+        self.assertIn(html.escape(license_text, quote=False), page)
+
     def test_source_lock(self):
         builder.pinned()
         self.assertEqual(builder.PIN,"623ddf2adfc260bb100470fb0a983bb2416e534a")

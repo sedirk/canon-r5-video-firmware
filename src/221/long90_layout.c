@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later */
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 #include "movie_mode.h"
 #include "long90_layout.h"
 #ifdef R5_UHD_LONG

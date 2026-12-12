@@ -81,6 +81,9 @@ li::before{content:counter(steps);display:grid;place-items:center;border-radius:
 .notice svg{margin-top:1px}
 footer{font-size:12px;color:var(--muted);gap:14px;padding:24px 0 34px;flex-wrap:wrap}
 .footer-note{gap:7px}
+.license{font-size:12px;color:var(--muted);margin-top:18px}
+.license summary{cursor:pointer;width:fit-content}
+.license pre{max-height:45vh;overflow:auto;background:white;border:1px solid var(--line);padding:16px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:800px){
  .wrap{max-width:610px}
  .grid{grid-template-columns:1fr;gap:16px}
@@ -226,6 +229,12 @@ footer{font-size:12px;color:var(--muted);gap:14px;padding:24px 0 34px;flex-wrap:
     </svg>
     <p data-i="risk">非官方扩展。过热、供电不足或写卡异常可能中断录制并损坏文件。回退时先关机，等读写灯熄灭后取出启动卡，换用普通卡或恢复已备份的启动文件。机身 BootDisk 设置会保留。</p>
   </div>
+  <details class="license">
+    <summary>GPL-3.0-or-later · <span data-i="license">开源许可与源码</span></summary>
+    <p data-i="credits">包含 r-mod 和 Magic Lantern 社区的贡献。软件不提供担保。对应源码及第三方声明随本版源码包提供。</p>
+    <p>https://github.com/sedirk/canon-r5-video-firmware/releases/tag/v1.0.0</p>
+    <pre lang="en">__GPL_TEXT__</pre>
+  </details>
   <footer>
     <span class="footer-note">
       <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35">
@@ -257,6 +266,8 @@ footer{font-size:12px;color:var(--muted);gap:14px;padding:24px 0 34px;flex-wrap:
     risk: "Unofficial extension. Heat, loss of power or card errors can interrupt recording and damage files. To roll back, power off, wait for the access light to go out, then remove the boot card. Use a regular card or restore the previous boot file. BootDisk remains enabled.",
     privacy: "Processed locally in your browser. No uploads or automatic card writes.",
     footer: "Keep your ROM and generated boot file private.",
+    license: "License and source code",
+    credits: "Includes contributions from r-mod and Magic Lantern. No warranty is provided. The source archive for this release contains corresponding source and third-party notices.",
     browserTitle: "EOS R5 · SD boot file builder", drop: "Drop your main ROM here",
     choose: "or click to select a file", another: "Select another file", working: "Processing locally…",
     idle: "Selecting a file starts the local checks and build.", busy: "Checking the ROM and building the boot file…",

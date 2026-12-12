@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later
+/* SPDX-License-Identifier: GPL-3.0-or-later
  * Ordinary recording, single primary file, card A. Only the existing write
  * completion callback follows movie objects. The GUI sees copied values.
  */

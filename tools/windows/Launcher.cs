@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Windows .NET Framework 4.x. The browser, not this launcher, handles the user's ROM.
 using System;
 using System.Collections.Generic;

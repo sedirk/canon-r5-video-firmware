@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later */
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 #ifndef R5_MOVIE_MODE_H
 #define R5_MOVIE_MODE_H
 #include <stdint.h>

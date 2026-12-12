@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later
+/* SPDX-License-Identifier: GPL-3.0-or-later
  * LLVM lowers the multi_shape assignment to the ARM EABI copy helper. */
 .syntax unified
 .cpu cortex-a9

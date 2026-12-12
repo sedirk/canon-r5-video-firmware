@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later
+/* SPDX-License-Identifier: GPL-3.0-or-later
  * Based on r-mod's XPan linker layout. Keep LMA contiguous across aligned VMAs. */
 ENTRY(_start)
 SECTIONS {

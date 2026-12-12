@@ -1,5 +1,5 @@
 """Verify the published EOS R5 2.2.1 build and replay it offline with Unicorn."""
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 from __future__ import annotations
 import argparse
 from contextlib import contextmanager

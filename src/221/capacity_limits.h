@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later */
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 #ifndef R5_CAPACITY_LIMITS_H
 #define R5_CAPACITY_LIMITS_H
 /* Shared by the writer and playback comparison. Each bank still occupies

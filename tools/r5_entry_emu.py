@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Verify the EOS R5 2.2.1 entry and copy with Unicorn 2.1.4.
 
 Execution stops on arrival at the primary resident entry. This checks the

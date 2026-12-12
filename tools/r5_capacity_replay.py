@@ -1,5 +1,5 @@
 """Replay the bounded FHD/PCM writer at three regular movie rates using host RAM."""
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 import json
 import struct
 from fractions import Fraction

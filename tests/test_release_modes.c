@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later
+/* SPDX-License-Identifier: GPL-3.0-or-later
  * Pure host policy checks. No ROM, cards, emulated service calls or media.
  * Compile this and both trial modules with -DR5_UHD_LONG=1. */
 #include "r5_uhd_trial.h"

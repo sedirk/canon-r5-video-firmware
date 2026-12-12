@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later
+/* SPDX-License-Identifier: GPL-3.0-or-later
  * EOS R5 2.2.1. Never write a Canon-owned variable. One GUI state writer,
  * one property producer. Epoch tags prevent a late event authorizing a new take.
  */

@@ -81,6 +81,9 @@ li::before{content:counter(steps);display:grid;place-items:center;border-radius:
 .notice svg{margin-top:1px}
 footer{font-size:12px;color:var(--muted);gap:14px;padding:24px 0 34px;flex-wrap:wrap}
 .footer-note{gap:7px}
+.license{font-size:12px;color:var(--muted);margin-top:18px}
+.license summary{cursor:pointer;width:fit-content}
+.license pre{max-height:45vh;overflow:auto;background:white;border:1px solid var(--line);padding:16px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:800px){
  .wrap{max-width:610px}
  .grid{grid-template-columns:1fr;gap:16px}
@@ -226,6 +229,686 @@ footer{font-size:12px;color:var(--muted);gap:14px;padding:24px 0 34px;flex-wrap:
     </svg>
     <p data-i="risk">非官方扩展。过热、供电不足或写卡异常可能中断录制并损坏文件。回退时先关机，等读写灯熄灭后取出启动卡，换用普通卡或恢复已备份的启动文件。机身 BootDisk 设置会保留。</p>
   </div>
+  <details class="license">
+    <summary>GPL-3.0-or-later · <span data-i="license">开源许可与源码</span></summary>
+    <p data-i="credits">包含 r-mod 和 Magic Lantern 社区的贡献。软件不提供担保。对应源码及第三方声明随本版源码包提供。</p>
+    <p>https://github.com/sedirk/canon-r5-video-firmware/releases/tag/v1.0.0</p>
+    <pre lang="en">                    GNU GENERAL PUBLIC LICENSE
+                       Version 3, 29 June 2007
+
+ Copyright (C) 2007 Free Software Foundation, Inc. &lt;https://fsf.org/&gt;
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
+
+                            Preamble
+
+  The GNU General Public License is a free, copyleft license for
+software and other kinds of works.
+
+  The licenses for most software and other practical works are designed
+to take away your freedom to share and change the works.  By contrast,
+the GNU General Public License is intended to guarantee your freedom to
+share and change all versions of a program--to make sure it remains free
+software for all its users.  We, the Free Software Foundation, use the
+GNU General Public License for most of our software; it applies also to
+any other work released this way by its authors.  You can apply it to
+your programs, too.
+
+  When we speak of free software, we are referring to freedom, not
+price.  Our General Public Licenses are designed to make sure that you
+have the freedom to distribute copies of free software (and charge for
+them if you wish), that you receive source code or can get it if you
+want it, that you can change the software or use pieces of it in new
+free programs, and that you know you can do these things.
+
+  To protect your rights, we need to prevent others from denying you
+these rights or asking you to surrender the rights.  Therefore, you have
+certain responsibilities if you distribute copies of the software, or if
+you modify it: responsibilities to respect the freedom of others.
+
+  For example, if you distribute copies of such a program, whether
+gratis or for a fee, you must pass on to the recipients the same
+freedoms that you received.  You must make sure that they, too, receive
+or can get the source code.  And you must show them these terms so they
+know their rights.
+
+  Developers that use the GNU GPL protect your rights with two steps:
+(1) assert copyright on the software, and (2) offer you this License
+giving you legal permission to copy, distribute and/or modify it.
+
+  For the developers' and authors' protection, the GPL clearly explains
+that there is no warranty for this free software.  For both users' and
+authors' sake, the GPL requires that modified versions be marked as
+changed, so that their problems will not be attributed erroneously to
+authors of previous versions.
+
+  Some devices are designed to deny users access to install or run
+modified versions of the software inside them, although the manufacturer
+can do so.  This is fundamentally incompatible with the aim of
+protecting users' freedom to change the software.  The systematic
+pattern of such abuse occurs in the area of products for individuals to
+use, which is precisely where it is most unacceptable.  Therefore, we
+have designed this version of the GPL to prohibit the practice for those
+products.  If such problems arise substantially in other domains, we
+stand ready to extend this provision to those domains in future versions
+of the GPL, as needed to protect the freedom of users.
+
+  Finally, every program is threatened constantly by software patents.
+States should not allow patents to restrict development and use of
+software on general-purpose computers, but in those that do, we wish to
+avoid the special danger that patents applied to a free program could
+make it effectively proprietary.  To prevent this, the GPL assures that
+patents cannot be used to render the program non-free.
+
+  The precise terms and conditions for copying, distribution and
+modification follow.
+
+                       TERMS AND CONDITIONS
+
+  0. Definitions.
+
+  "This License" refers to version 3 of the GNU General Public License.
+
+  "Copyright" also means copyright-like laws that apply to other kinds of
+works, such as semiconductor masks.
+
+  "The Program" refers to any copyrightable work licensed under this
+License.  Each licensee is addressed as "you".  "Licensees" and
+"recipients" may be individuals or organizations.
+
+  To "modify" a work means to copy from or adapt all or part of the work
+in a fashion requiring copyright permission, other than the making of an
+exact copy.  The resulting work is called a "modified version" of the
+earlier work or a work "based on" the earlier work.
+
+  A "covered work" means either the unmodified Program or a work based
+on the Program.
+
+  To "propagate" a work means to do anything with it that, without
+permission, would make you directly or secondarily liable for
+infringement under applicable copyright law, except executing it on a
+computer or modifying a private copy.  Propagation includes copying,
+distribution (with or without modification), making available to the
+public, and in some countries other activities as well.
+
+  To "convey" a work means any kind of propagation that enables other
+parties to make or receive copies.  Mere interaction with a user through
+a computer network, with no transfer of a copy, is not conveying.
+
+  An interactive user interface displays "Appropriate Legal Notices"
+to the extent that it includes a convenient and prominently visible
+feature that (1) displays an appropriate copyright notice, and (2)
+tells the user that there is no warranty for the work (except to the
+extent that warranties are provided), that licensees may convey the
+work under this License, and how to view a copy of this License.  If
+the interface presents a list of user commands or options, such as a
+menu, a prominent item in the list meets this criterion.
+
+  1. Source Code.
+
+  The "source code" for a work means the preferred form of the work
+for making modifications to it.  "Object code" means any non-source
+form of a work.
+
+  A "Standard Interface" means an interface that either is an official
+standard defined by a recognized standards body, or, in the case of
+interfaces specified for a particular programming language, one that
+is widely used among developers working in that language.
+
+  The "System Libraries" of an executable work include anything, other
+than the work as a whole, that (a) is included in the normal form of
+packaging a Major Component, but which is not part of that Major
+Component, and (b) serves only to enable use of the work with that
+Major Component, or to implement a Standard Interface for which an
+implementation is available to the public in source code form.  A
+"Major Component", in this context, means a major essential component
+(kernel, window system, and so on) of the specific operating system
+(if any) on which the executable work runs, or a compiler used to
+produce the work, or an object code interpreter used to run it.
+
+  The "Corresponding Source" for a work in object code form means all
+the source code needed to generate, install, and (for an executable
+work) run the object code and to modify the work, including scripts to
+control those activities.  However, it does not include the work's
+System Libraries, or general-purpose tools or generally available free
+programs which are used unmodified in performing those activities but
+which are not part of the work.  For example, Corresponding Source
+includes interface definition files associated with source files for
+the work, and the source code for shared libraries and dynamically
+linked subprograms that the work is specifically designed to require,
+such as by intimate data communication or control flow between those
+subprograms and other parts of the work.
+
+  The Corresponding Source need not include anything that users
+can regenerate automatically from other parts of the Corresponding
+Source.
+
+  The Corresponding Source for a work in source code form is that
+same work.
+
+  2. Basic Permissions.
+
+  All rights granted under this License are granted for the term of
+copyright on the Program, and are irrevocable provided the stated
+conditions are met.  This License explicitly affirms your unlimited
+permission to run the unmodified Program.  The output from running a
+covered work is covered by this License only if the output, given its
+content, constitutes a covered work.  This License acknowledges your
+rights of fair use or other equivalent, as provided by copyright law.
+
+  You may make, run and propagate covered works that you do not
+convey, without conditions so long as your license otherwise remains
+in force.  You may convey covered works to others for the sole purpose
+of having them make modifications exclusively for you, or provide you
+with facilities for running those works, provided that you comply with
+the terms of this License in conveying all material for which you do
+not control copyright.  Those thus making or running the covered works
+for you must do so exclusively on your behalf, under your direction
+and control, on terms that prohibit them from making any copies of
+your copyrighted material outside their relationship with you.
+
+  Conveying under any other circumstances is permitted solely under
+the conditions stated below.  Sublicensing is not allowed; section 10
+makes it unnecessary.
+
+  3. Protecting Users' Legal Rights From Anti-Circumvention Law.
+
+  No covered work shall be deemed part of an effective technological
+measure under any applicable law fulfilling obligations under article
+11 of the WIPO copyright treaty adopted on 20 December 1996, or
+similar laws prohibiting or restricting circumvention of such
+measures.
+
+  When you convey a covered work, you waive any legal power to forbid
+circumvention of technological measures to the extent such circumvention
+is effected by exercising rights under this License with respect to
+the covered work, and you disclaim any intention to limit operation or
+modification of the work as a means of enforcing, against the work's
+users, your or third parties' legal rights to forbid circumvention of
+technological measures.
+
+  4. Conveying Verbatim Copies.
+
+  You may convey verbatim copies of the Program's source code as you
+receive it, in any medium, provided that you conspicuously and
+appropriately publish on each copy an appropriate copyright notice;
+keep intact all notices stating that this License and any
+non-permissive terms added in accord with section 7 apply to the code;
+keep intact all notices of the absence of any warranty; and give all
+recipients a copy of this License along with the Program.
+
+  You may charge any price or no price for each copy that you convey,
+and you may offer support or warranty protection for a fee.
+
+  5. Conveying Modified Source Versions.
+
+  You may convey a work based on the Program, or the modifications to
+produce it from the Program, in the form of source code under the
+terms of section 4, provided that you also meet all of these conditions:
+
+    a) The work must carry prominent notices stating that you modified
+    it, and giving a relevant date.
+
+    b) The work must carry prominent notices stating that it is
+    released under this License and any conditions added under section
+    7.  This requirement modifies the requirement in section 4 to
+    "keep intact all notices".
+
+    c) You must license the entire work, as a whole, under this
+    License to anyone who comes into possession of a copy.  This
+    License will therefore apply, along with any applicable section 7
+    additional terms, to the whole of the work, and all its parts,
+    regardless of how they are packaged.  This License gives no
+    permission to license the work in any other way, but it does not
+    invalidate such permission if you have separately received it.
+
+    d) If the work has interactive user interfaces, each must display
+    Appropriate Legal Notices; however, if the Program has interactive
+    interfaces that do not display Appropriate Legal Notices, your
+    work need not make them do so.
+
+  A compilation of a covered work with other separate and independent
+works, which are not by their nature extensions of the covered work,
+and which are not combined with it such as to form a larger program,
+in or on a volume of a storage or distribution medium, is called an
+"aggregate" if the compilation and its resulting copyright are not
+used to limit the access or legal rights of the compilation's users
+beyond what the individual works permit.  Inclusion of a covered work
+in an aggregate does not cause this License to apply to the other
+parts of the aggregate.
+
+  6. Conveying Non-Source Forms.
+
+  You may convey a covered work in object code form under the terms
+of sections 4 and 5, provided that you also convey the
+machine-readable Corresponding Source under the terms of this License,
+in one of these ways:
+
+    a) Convey the object code in, or embodied in, a physical product
+    (including a physical distribution medium), accompanied by the
+    Corresponding Source fixed on a durable physical medium
+    customarily used for software interchange.
+
+    b) Convey the object code in, or embodied in, a physical product
+    (including a physical distribution medium), accompanied by a
+    written offer, valid for at least three years and valid for as
+    long as you offer spare parts or customer support for that product
+    model, to give anyone who possesses the object code either (1) a
+    copy of the Corresponding Source for all the software in the
+    product that is covered by this License, on a durable physical
+    medium customarily used for software interchange, for a price no
+    more than your reasonable cost of physically performing this
+    conveying of source, or (2) access to copy the
+    Corresponding Source from a network server at no charge.
+
+    c) Convey individual copies of the object code with a copy of the
+    written offer to provide the Corresponding Source.  This
+    alternative is allowed only occasionally and noncommercially, and
+    only if you received the object code with such an offer, in accord
+    with subsection 6b.
+
+    d) Convey the object code by offering access from a designated
+    place (gratis or for a charge), and offer equivalent access to the
+    Corresponding Source in the same way through the same place at no
+    further charge.  You need not require recipients to copy the
+    Corresponding Source along with the object code.  If the place to
+    copy the object code is a network server, the Corresponding Source
+    may be on a different server (operated by you or a third party)
+    that supports equivalent copying facilities, provided you maintain
+    clear directions next to the object code saying where to find the
+    Corresponding Source.  Regardless of what server hosts the
+    Corresponding Source, you remain obligated to ensure that it is
+    available for as long as needed to satisfy these requirements.
+
+    e) Convey the object code using peer-to-peer transmission, provided
+    you inform other peers where the object code and Corresponding
+    Source of the work are being offered to the general public at no
+    charge under subsection 6d.
+
+  A separable portion of the object code, whose source code is excluded
+from the Corresponding Source as a System Library, need not be
+included in conveying the object code work.
+
+  A "User Product" is either (1) a "consumer product", which means any
+tangible personal property which is normally used for personal, family,
+or household purposes, or (2) anything designed or sold for incorporation
+into a dwelling.  In determining whether a product is a consumer product,
+doubtful cases shall be resolved in favor of coverage.  For a particular
+product received by a particular user, "normally used" refers to a
+typical or common use of that class of product, regardless of the status
+of the particular user or of the way in which the particular user
+actually uses, or expects or is expected to use, the product.  A product
+is a consumer product regardless of whether the product has substantial
+commercial, industrial or non-consumer uses, unless such uses represent
+the only significant mode of use of the product.
+
+  "Installation Information" for a User Product means any methods,
+procedures, authorization keys, or other information required to install
+and execute modified versions of a covered work in that User Product from
+a modified version of its Corresponding Source.  The information must
+suffice to ensure that the continued functioning of the modified object
+code is in no case prevented or interfered with solely because
+modification has been made.
+
+  If you convey an object code work under this section in, or with, or
+specifically for use in, a User Product, and the conveying occurs as
+part of a transaction in which the right of possession and use of the
+User Product is transferred to the recipient in perpetuity or for a
+fixed term (regardless of how the transaction is characterized), the
+Corresponding Source conveyed under this section must be accompanied
+by the Installation Information.  But this requirement does not apply
+if neither you nor any third party retains the ability to install
+modified object code on the User Product (for example, the work has
+been installed in ROM).
+
+  The requirement to provide Installation Information does not include a
+requirement to continue to provide support service, warranty, or updates
+for a work that has been modified or installed by the recipient, or for
+the User Product in which it has been modified or installed.  Access to a
+network may be denied when the modification itself materially and
+adversely affects the operation of the network or violates the rules and
+protocols for communication across the network.
+
+  Corresponding Source conveyed, and Installation Information provided,
+in accord with this section must be in a format that is publicly
+documented (and with an implementation available to the public in
+source code form), and must require no special password or key for
+unpacking, reading or copying.
+
+  7. Additional Terms.
+
+  "Additional permissions" are terms that supplement the terms of this
+License by making exceptions from one or more of its conditions.
+Additional permissions that are applicable to the entire Program shall
+be treated as though they were included in this License, to the extent
+that they are valid under applicable law.  If additional permissions
+apply only to part of the Program, that part may be used separately
+under those permissions, but the entire Program remains governed by
+this License without regard to the additional permissions.
+
+  When you convey a copy of a covered work, you may at your option
+remove any additional permissions from that copy, or from any part of
+it.  (Additional permissions may be written to require their own
+removal in certain cases when you modify the work.)  You may place
+additional permissions on material, added by you to a covered work,
+for which you have or can give appropriate copyright permission.
+
+  Notwithstanding any other provision of this License, for material you
+add to a covered work, you may (if authorized by the copyright holders of
+that material) supplement the terms of this License with terms:
+
+    a) Disclaiming warranty or limiting liability differently from the
+    terms of sections 15 and 16 of this License; or
+
+    b) Requiring preservation of specified reasonable legal notices or
+    author attributions in that material or in the Appropriate Legal
+    Notices displayed by works containing it; or
+
+    c) Prohibiting misrepresentation of the origin of that material, or
+    requiring that modified versions of such material be marked in
+    reasonable ways as different from the original version; or
+
+    d) Limiting the use for publicity purposes of names of licensors or
+    authors of the material; or
+
+    e) Declining to grant rights under trademark law for use of some
+    trade names, trademarks, or service marks; or
+
+    f) Requiring indemnification of licensors and authors of that
+    material by anyone who conveys the material (or modified versions of
+    it) with contractual assumptions of liability to the recipient, for
+    any liability that these contractual assumptions directly impose on
+    those licensors and authors.
+
+  All other non-permissive additional terms are considered "further
+restrictions" within the meaning of section 10.  If the Program as you
+received it, or any part of it, contains a notice stating that it is
+governed by this License along with a term that is a further
+restriction, you may remove that term.  If a license document contains
+a further restriction but permits relicensing or conveying under this
+License, you may add to a covered work material governed by the terms
+of that license document, provided that the further restriction does
+not survive such relicensing or conveying.
+
+  If you add terms to a covered work in accord with this section, you
+must place, in the relevant source files, a statement of the
+additional terms that apply to those files, or a notice indicating
+where to find the applicable terms.
+
+  Additional terms, permissive or non-permissive, may be stated in the
+form of a separately written license, or stated as exceptions;
+the above requirements apply either way.
+
+  8. Termination.
+
+  You may not propagate or modify a covered work except as expressly
+provided under this License.  Any attempt otherwise to propagate or
+modify it is void, and will automatically terminate your rights under
+this License (including any patent licenses granted under the third
+paragraph of section 11).
+
+  However, if you cease all violation of this License, then your
+license from a particular copyright holder is reinstated (a)
+provisionally, unless and until the copyright holder explicitly and
+finally terminates your license, and (b) permanently, if the copyright
+holder fails to notify you of the violation by some reasonable means
+prior to 60 days after the cessation.
+
+  Moreover, your license from a particular copyright holder is
+reinstated permanently if the copyright holder notifies you of the
+violation by some reasonable means, this is the first time you have
+received notice of violation of this License (for any work) from that
+copyright holder, and you cure the violation prior to 30 days after
+your receipt of the notice.
+
+  Termination of your rights under this section does not terminate the
+licenses of parties who have received copies or rights from you under
+this License.  If your rights have been terminated and not permanently
+reinstated, you do not qualify to receive new licenses for the same
+material under section 10.
+
+  9. Acceptance Not Required for Having Copies.
+
+  You are not required to accept this License in order to receive or
+run a copy of the Program.  Ancillary propagation of a covered work
+occurring solely as a consequence of using peer-to-peer transmission
+to receive a copy likewise does not require acceptance.  However,
+nothing other than this License grants you permission to propagate or
+modify any covered work.  These actions infringe copyright if you do
+not accept this License.  Therefore, by modifying or propagating a
+covered work, you indicate your acceptance of this License to do so.
+
+  10. Automatic Licensing of Downstream Recipients.
+
+  Each time you convey a covered work, the recipient automatically
+receives a license from the original licensors, to run, modify and
+propagate that work, subject to this License.  You are not responsible
+for enforcing compliance by third parties with this License.
+
+  An "entity transaction" is a transaction transferring control of an
+organization, or substantially all assets of one, or subdividing an
+organization, or merging organizations.  If propagation of a covered
+work results from an entity transaction, each party to that
+transaction who receives a copy of the work also receives whatever
+licenses to the work the party's predecessor in interest had or could
+give under the previous paragraph, plus a right to possession of the
+Corresponding Source of the work from the predecessor in interest, if
+the predecessor has it or can get it with reasonable efforts.
+
+  You may not impose any further restrictions on the exercise of the
+rights granted or affirmed under this License.  For example, you may
+not impose a license fee, royalty, or other charge for exercise of
+rights granted under this License, and you may not initiate litigation
+(including a cross-claim or counterclaim in a lawsuit) alleging that
+any patent claim is infringed by making, using, selling, offering for
+sale, or importing the Program or any portion of it.
+
+  11. Patents.
+
+  A "contributor" is a copyright holder who authorizes use under this
+License of the Program or a work on which the Program is based.  The
+work thus licensed is called the contributor's "contributor version".
+
+  A contributor's "essential patent claims" are all patent claims
+owned or controlled by the contributor, whether already acquired or
+hereafter acquired, that would be infringed by some manner, permitted
+by this License, of making, using, or selling its contributor version,
+but do not include claims that would be infringed only as a
+consequence of further modification of the contributor version.  For
+purposes of this definition, "control" includes the right to grant
+patent sublicenses in a manner consistent with the requirements of
+this License.
+
+  Each contributor grants you a non-exclusive, worldwide, royalty-free
+patent license under the contributor's essential patent claims, to
+make, use, sell, offer for sale, import and otherwise run, modify and
+propagate the contents of its contributor version.
+
+  In the following three paragraphs, a "patent license" is any express
+agreement or commitment, however denominated, not to enforce a patent
+(such as an express permission to practice a patent or covenant not to
+sue for patent infringement).  To "grant" such a patent license to a
+party means to make such an agreement or commitment not to enforce a
+patent against the party.
+
+  If you convey a covered work, knowingly relying on a patent license,
+and the Corresponding Source of the work is not available for anyone
+to copy, free of charge and under the terms of this License, through a
+publicly available network server or other readily accessible means,
+then you must either (1) cause the Corresponding Source to be so
+available, or (2) arrange to deprive yourself of the benefit of the
+patent license for this particular work, or (3) arrange, in a manner
+consistent with the requirements of this License, to extend the patent
+license to downstream recipients.  "Knowingly relying" means you have
+actual knowledge that, but for the patent license, your conveying the
+covered work in a country, or your recipient's use of the covered work
+in a country, would infringe one or more identifiable patents in that
+country that you have reason to believe are valid.
+
+  If, pursuant to or in connection with a single transaction or
+arrangement, you convey, or propagate by procuring conveyance of, a
+covered work, and grant a patent license to some of the parties
+receiving the covered work authorizing them to use, propagate, modify
+or convey a specific copy of the covered work, then the patent license
+you grant is automatically extended to all recipients of the covered
+work and works based on it.
+
+  A patent license is "discriminatory" if it does not include within
+the scope of its coverage, prohibits the exercise of, or is
+conditioned on the non-exercise of one or more of the rights that are
+specifically granted under this License.  You may not convey a covered
+work if you are a party to an arrangement with a third party that is
+in the business of distributing software, under which you make payment
+to the third party based on the extent of your activity of conveying
+the work, and under which the third party grants, to any of the
+parties who would receive the covered work from you, a discriminatory
+patent license (a) in connection with copies of the covered work
+conveyed by you (or copies made from those copies), or (b) primarily
+for and in connection with specific products or compilations that
+contain the covered work, unless you entered into that arrangement,
+or that patent license was granted, prior to 28 March 2007.
+
+  Nothing in this License shall be construed as excluding or limiting
+any implied license or other defenses to infringement that may
+otherwise be available to you under applicable patent law.
+
+  12. No Surrender of Others' Freedom.
+
+  If conditions are imposed on you (whether by court order, agreement or
+otherwise) that contradict the conditions of this License, they do not
+excuse you from the conditions of this License.  If you cannot convey a
+covered work so as to satisfy simultaneously your obligations under this
+License and any other pertinent obligations, then as a consequence you
+may not convey it at all.  For example, if you agree to terms that obligate
+you to collect a royalty for further conveying from those to whom you
+convey the Program, the only way you could satisfy both those terms and
+this License would be to refrain entirely from conveying the Program.
+
+  13. Use with the GNU Affero General Public License.
+
+  Notwithstanding any other provision of this License, you have
+permission to link or combine any covered work with a work licensed
+under version 3 of the GNU Affero General Public License into a single
+combined work, and to convey the resulting work.  The terms of this
+License will continue to apply to the part which is the covered work,
+but the special requirements of the GNU Affero General Public License,
+section 13, concerning interaction through a network will apply to the
+combination as such.
+
+  14. Revised Versions of this License.
+
+  The Free Software Foundation may publish revised and/or new versions of
+the GNU General Public License from time to time.  Such new versions will
+be similar in spirit to the present version, but may differ in detail to
+address new problems or concerns.
+
+  Each version is given a distinguishing version number.  If the
+Program specifies that a certain numbered version of the GNU General
+Public License "or any later version" applies to it, you have the
+option of following the terms and conditions either of that numbered
+version or of any later version published by the Free Software
+Foundation.  If the Program does not specify a version number of the
+GNU General Public License, you may choose any version ever published
+by the Free Software Foundation.
+
+  If the Program specifies that a proxy can decide which future
+versions of the GNU General Public License can be used, that proxy's
+public statement of acceptance of a version permanently authorizes you
+to choose that version for the Program.
+
+  Later license versions may give you additional or different
+permissions.  However, no additional obligations are imposed on any
+author or copyright holder as a result of your choosing to follow a
+later version.
+
+  15. Disclaimer of Warranty.
+
+  THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY
+APPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT
+HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM "AS IS" WITHOUT WARRANTY
+OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE
+PROGRAM IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE
+COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+  16. Limitation of Liability.
+
+  IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING
+WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS
+THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY
+GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE
+USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF
+DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD
+PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS),
+EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGES.
+
+  17. Interpretation of Sections 15 and 16.
+
+  If the disclaimer of warranty and limitation of liability provided
+above cannot be given local legal effect according to their terms,
+reviewing courts shall apply local law that most closely approximates
+an absolute waiver of all civil liability in connection with the
+Program, unless a warranty or assumption of liability accompanies a
+copy of the Program in return for a fee.
+
+                     END OF TERMS AND CONDITIONS
+
+            How to Apply These Terms to Your New Programs
+
+  If you develop a new program, and you want it to be of the greatest
+possible use to the public, the best way to achieve this is to make it
+free software which everyone can redistribute and change under these terms.
+
+  To do so, attach the following notices to the program.  It is safest
+to attach them to the start of each source file to most effectively
+state the exclusion of warranty; and each file should have at least
+the "copyright" line and a pointer to where the full notice is found.
+
+    &lt;one line to give the program's name and a brief idea of what it does.&gt;
+    Copyright (C) &lt;year&gt;  &lt;name of author&gt;
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see &lt;https://www.gnu.org/licenses/&gt;.
+
+Also add information on how to contact you by electronic and paper mail.
+
+  If the program does terminal interaction, make it output a short
+notice like this when it starts in an interactive mode:
+
+    &lt;program&gt;  Copyright (C) &lt;year&gt;  &lt;name of author&gt;
+    This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.
+    This is free software, and you are welcome to redistribute it
+    under certain conditions; type `show c' for details.
+
+The hypothetical commands `show w' and `show c' should show the appropriate
+parts of the General Public License.  Of course, your program's commands
+might be different; for a GUI interface, you would use an "about box".
+
+  You should also get your employer (if you work as a programmer) or school,
+if any, to sign a "copyright disclaimer" for the program, if necessary.
+For more information on this, and how to apply and follow the GNU GPL, see
+&lt;https://www.gnu.org/licenses/&gt;.
+
+  The GNU General Public License does not permit incorporating your program
+into proprietary programs.  If your program is a subroutine library, you
+may consider it more useful to permit linking proprietary applications with
+the library.  If this is what you want to do, use the GNU Lesser General
+Public License instead of this License.  But first, please read
+&lt;https://www.gnu.org/licenses/why-not-lgpl.html&gt;.
+</pre>
+  </details>
   <footer>
     <span class="footer-note">
       <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35">
@@ -237,7 +920,7 @@ footer{font-size:12px;color:var(--muted);gap:14px;padding:24px 0 34px;flex-wrap:
   </footer>
 </main>
 <script>
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // The browser assembles one exact version. Neither the input nor output is sent anywhere.
 async function buildImage(input) {
   const {spec:s,segments} = {"spec":{"version":"1.0.0","target":"Canon EOS R5 firmware 2.2.1","inputBytes":67108864,"versionOffset":1050856,"pageSource":1048576,"pageStart":1152,"pageBytes":4096,"wordCount":65536,"wordSum":583614611,"imageBytes":48576,"sha256":"c75c7d6147a6e4f271bd5d4ac79811f47ef3ab0336e6bb09c878451313acfca6","edits":[[88,"fff76cff"],[98,"fff769ff"],[142,"fff751ff"],[152,"fff74eff"],[174,"00f01db8"],[312,"fff700ff"],[410,"fff7d1fe"]],"upstreamRegions":206,"runtimePages":66,"checks":[[1048576,262144,"5f0ccc3c2b313f29c98f9bae8d28b20670752ed3c7620989f7dc9623b01ebd80"],[1048576,4096,"2768bc9087e4911c8c611306106d8fd2b9a638d390476fe512910ae9e458fc53"],[23416,64,"dadc436ddee88961c88a9c164e12d0aaa075e8176082161924bfe09d95d63e32"],[53366,28,"a244579bd48dfee44e4f74ccf7707f3767354b15e8bc8356aa0ebc7ca00f3a48"],[2612344,64,"d26a3bf811b823a7b4536fe260b311db3037889df6a92218b9c2552b4be3d201"],[1049118,64,"8fe6dd50c8e8b9270bb77f0873297b70efe88baeac02caba973efd6d3e604e65"],[8425024,40,"a4d2d9e2137a09964265172120567f1c18fb6796d9c1be21e14e0bfac00d605a"],[8425236,44,"fa189b8383785d10dbab64e2d175fa84b9e2c80a64180da7cf80b57ef280fd93"],[8433900,78,"a80dedbaf7c5a73d59c71b771e348e7607e5b7fca998cf9dcf153421a2eaceb9"],[8265482,64,"02a7100706bfcd36ee6fbde3c5985093d075ebbb99f469b8ed32dc9049850329"],[8267256,64,"f6f0e4fe10a5358ba0647ebeed83988e0bc50e725369f05d7ee6108210b3b4c2"],[8269166,64,"356dde417dcccb2be209c4cbf3996acf5d50022046f9d181b876b3f60f0826a1"],[8274158,64,"900d5b241ff771fbff4feef14accbcca749fe12592c377e4a35150b0f0ecff77"],[8276064,64,"1580f11599a0557b38cd1d77793d1c044cbaeb43924e636ddc23415bea4a6033"],[8328962,62,"a05f04c9809d233d3e4a211f8bf58a848e4ec6a7a96518526b5687b370cc74d7"],[5119968,52,"ef24b3b09577315db4288511ab2fffb57192abfc59a74ccae85bf28afb4a7d4c"],[8328410,20,"7f4948c3a5a3771fd2e46a87f7b73fa4455e220fbe05b805fc7e943b28fbdc61"],[9116016,64,"b79fef6ca744e85f4ad572daeb73df4e98c02fa4635ee6afc25683ac9cf6fef9"],[8331210,64,"f72cfd3e49330e57db78010a429e31ceaad38001aa913aaa0a6b06148ed8b94b"],[8332660,64,"e264587f3f3eff37d1ed68f3f869367ba2588676e1e152ac4a3afdeb087504ee"],[8430292,64,"4ad2660dd8d91f3f82260efc18246631b7694ada4d9c2ca47dacde6951993ad7"],[4712820,64,"c82105c25754bdbd2e140f1f41d69c7b34d9c273039b2ea85c5aacecf30deec4"],[4713118,64,"495575cc666d9d239cd4c1218536ae17c8c2d2985af0368a17444b1e70831f44"],[4712952,46,"39bb1f2b86ca2dad03acd492390d994cf68335d404c83c7da12fb5a1078b0a11"],[7809398,18,"4100aac565b38dfc48375365dbf826d06903cdba4fa55b25e35bd47e1403e30e"],[4096,4096,"12879a4b75512c4927c04d62e850ab49082f3705e1fd8b31bcdc8f396afff4bc"],[1048576,4096,"2768bc9087e4911c8c611306106d8fd2b9a638d390476fe512910ae9e458fc53"],[1089536,4096,"5afc383ed13f38e54f841b716c94c41a50217df2764f23f1f07ae1ad21afa80d"],[1175552,4096,"98f6a0c469dc61e162867d8c13be1b371d75754a0c23d48ad7ef9f8539175fea"],[1196032,4096,"f646416f010a2b7324bf7e848288a213495fadad9ca04bde610cd4f805dbedbc"],[1200128,4096,"a47b0db69415b8960d54debc93f612c13796753deb2b3d1f79e0110b53f1d50a"],[1220608,4096,"d3007ce3b14fe61229c02669b52cbd935e2142d72357e3fa4a7b5223022ca959"],[1249280,4096,"affd94f35ede57ebd292b44f571a4dca172fd18bf5e8e9d1fd1c7ded4a15f289"],[1253376,4096,"2fc3cf6fccfd290794f76413d10968b7baf07be293425fc04a72f6d90da1408f"],[1294336,4096,"47096c7f08b48e6530c925354de59e4d3279245c1f2f0e3370c4c87a886ebf94"],[1298432,4096,"7c0b8028dcbba77ca03171104c57b7ababab464659e0cbea6233c00976bf90ae"],[1310720,4096,"7af7af8efdb03aae283f37972b6a961878ed707a8a1e3e4e489977c210fee656"],[1335296,4096,"0494e76369dd20d7c5bd6d7570c4db7a092ef19a569101aaa7cffd45a7e9f9ab"],[1445888,4096,"5bf3dba7f17c5be65d53607986032743bd994d87369f02ff15d955407e022eaa"],[1515520,4096,"cf391a1444c3e5072a2be9dbfdf996ae6791f376cd7cb66254fbe91b5127f794"],[1552384,4096,"9ff6cab8173dcbaa2aa344b88e68384f2049c9eebbb219092871d6306fa16ef9"],[1638400,4096,"6b0808d63d38c23cfa42d51da755a19c4c43089f31c868b2366d1375b7ef1c8e"],[1642496,4096,"c7aa2c80c83db76362d946047326f1ae48993738416db4d69d7ad6c0aae1fc21"],[1818624,4096,"0d1ae28cdc338d48af3630711626a18d884b47c7b7cd4a57a4ae5d34dcdf5253"],[1826816,4096,"80870e765c769a72479a35969428fccd798e0b009be2539ba3c109e422eceff8"],[2531328,4096,"5c9ae6afec0d802060c0cf4c82c3e86db84d86c88ae81e57ddcf68c96f45b58c"],[2772992,4096,"55f3074e24b36584e384627a9a5b0ba013945ba78f678ec32e249823341b3454"],[2781184,4096,"24e5e46cf356fff6f38fa27fec6c2e33ddc75287ea9477fe8993d891d2c659d7"],[2834432,4096,"f1b6d0b309874c30fed5a69f6c35dafcb3010fcdf1ecbf3fe52642b7b4aec3f9"],[2949120,4096,"41434dcaad708e3a2e6d013071b80836b43bd5e8b0537b50c5c0707484e19d73"],[2957312,4096,"bb49b6e7d5a5db1256d88cba683ec88dc0bceca053776f2053a865faad3e5a43"],[2981888,4096,"e701d06ef40b47af1fdb6769bb11d44265be5338737ba316bf8569d0ba91148d"],[3010560,4096,"ec86c0e9991d678e09ddcd71265319a44a91a2bb2fb8ee371c0d2a627dcc76a4"],[3043328,4096,"47e890478ebc10c669d8957f4d6d6cb4668b5d6dff36c7f69512afb98aeb6730"],[3047424,4096,"1c8aac5437fafc636be79a4b3d5ab1866a829b8c07ace8831d1b3f2310b9ce2a"],[3149824,4096,"c33efc1129ebe6ca6d372d5992111feafc5977486d56c55d0d3dcb2745dcdf33"],[3170304,4096,"683e977a9197366399325b252479cd5f52cf56b9564dc3b8ad353f7145cce883"],[3190784,4096,"3359308cd015b1ba423c524813d9df1b79020c8ee5b6173e186315c4f2ab73e3"],[3194880,4096,"ae1806f4bb8ba4e0b14b857e13cc2654b8de75ceb8c6fac263d839a5f6126b39"],[3223552,4096,"6c056e2af9f7cc61ac753d9b73dbc261d18bb6758225b02558b2107677553212"],[3227648,4096,"0307187b69379fb795873bde44538daf6d999b75a5617a01952113889512481d"],[3231744,4096,"4f761dc6e8e024286c62b217192dd84b374f7633dd1f75cd1008c412d575f7ee"],[3235840,4096,"d6f34ab4155d014976ac6554988d56c27f5ad631529557d26d4698ddf322cbae"],[3239936,4096,"b0bc92f65ac3eafbc0a345a76e86595d67535e41b0b8e7c681565d59a8dcc204"],[3244032,4096,"83854fa2df64feafaecd8fa25e5c706977aea8f0920e4d1ebb5ebe3b589d8daf"],[3248128,4096,"d6e45587b3c782b33a8528572418e6d60433f3dfa815716ff3a4fb09d2473db2"],[3280896,4096,"211b660087081a01e83604a8e1b9ba7f68ec1555b5d38a81dd4a7cf603f6a3fb"],[3289088,4096,"54d0520c1f9366338332ae4137dfa96e67a86677701329d5c0a38525ed8998e7"],[3293184,4096,"13bf1eb315b5d8f3789f704955459fdd74504945fa487c74a294f35653f37dc2"],[3301376,4096,"560f3df71b31addfa1629b952a4d4470448216874b1be98d8b2a4ac113b6f43e"],[3350528,4096,"1892dfb03b81d8cf21f1d6a438ecbe0813aef187fe3d8a02c303463c8cabf969"],[3354624,4096,"00c243f91e3934f7d95b1c4497e47f5c7146584c7d303878e767422ee1fd483c"],[3358720,4096,"0d0160a9178cda8c9354b328637de3443f14f6259bbaaf3e964a7e148ea63f77"],[3362816,4096,"46d5278950a2dfd5f815e3cc886bd54816c188dc3ca21c44d4d6f821c4c80dc6"],[3366912,4096,"5293a62723eda607211f3a915f9be57dc3c05f082868a60e63d7cd8275e3c058"],[3653632,4096,"80f498b7f10e3490af80c00141c2842a3865ec2a11696e37748402d718231355"],[3743744,4096,"59acc8d50c16c872a4d96e634d3647c5cd4a5ceefbf67d03b032d11fd685a8f0"],[3792896,4096,"ec9068591efee06142381fdba2064ba5a3a1b1a43f66b6e2266b2f61bee7c776"],[3825664,4096,"a7c62071df737a47a27316dd6465ab06a66c09e7726ac55a4488b9f6dacc6b46"],[4042752,4096,"f57e90709b543751f2831e2dbb0accdd00d8a81315fda7c90d75d49aa261ea32"],[4067328,4096,"f1c2c793f94a2e76ce5f591257f84a98d6f2b3cab7229ec9fe4e1367922ae390"],[4526080,4096,"f4ac7cfcfdf9f781274d74ff4699e6dcc81440b9c994e06d07babb6dc03d98a5"],[5115904,4096,"ac7401d70b63806aa902e17d445dad00866da4c3868b21c565ed2891b92efcc1"],[5120000,4096,"b392c1be7714cf75610db237ea12c934f704403ae487fc8a4d8f657bde600bb9"],[5214208,4096,"23abd894f1aa16b094b145ad7155afa0b61ac8aeee54269268f3d79a757f4991"],[5218304,4096,"749adf45d6a5462adf95c4a2e81855c6ac9faf3a99cf7de02393c9f2b44b1ae8"],[5414912,4096,"02a247aa84671af5f0d0d18a24ee5804071bc74b01240859308e3e8d638ac0be"],[5554176,4096,"7140b10685ebd6d60c05436d9f0251882015ba6c140787630a1c6ec5928be664"],[5849088,4096,"5f90e135cb378707d3ab136afbbd06a31a057d7e0bd86db02667a01f2174bd42"],[6152192,4096,"9363c0afb01bd0a0a9a827ad7ac75484d80ea617c5579ed81ea2718af679a92c"],[6156288,4096,"79fdd9e27b9d9bd9f89a496fa6e8f13a551b5b5dea1511e90a6f6eb6220b6604"],[6172672,4096,"62c6364346f834967d86868406e09e0a2d87292e2f91aea5ac78b7c0e067bfae"],[6279168,4096,"6d241c42dc19cb877fc94198f09aeecb2988e6325f8895d9b0243b7954467987"],[6283264,4096,"9fbe528f212b496222586dcc4efaa5bd375e01e2e240ae53e38b5894ffbe123d"],[6410240,4096,"9ae33e9c74bd55d29c4ccb2edbe15db6003e2da1e2cc06e911c4c9f31b4d5782"],[6414336,4096,"7ebc33c94f6c6f0d09dbe504b20bfe95172e24dda37f4eaebc88b36b28358ca5"],[6533120,4096,"092c24eacb210b142d9e43b910f1cac3d3f90fb07e13edb569d39cd8dc3c54ef"],[6549504,4096,"386d611a0a6dc35cfa635659f951dce4805fece74651525ac04d888301dd036e"],[6926336,4096,"7aa2b9a211cf53fd66e701959ab23954015537a7c3408b07399fdc04b1df4946"],[6938624,4096,"51240b9ef2438fd61cc723ee7d693cca7abfff827d0f5054a1c58d2a3f3533c7"],[7122944,4096,"08a4632e70237985b58b1da02a4dfd9c519151ad1ce5147ea3aa914dbed3d886"],[7127040,4096,"5fdf17e5f7420495bab939b2cb932ffbe9b29dc3bcf0f3712fa162debe1642a3"],[7249920,4096,"7160dc8a331fbf4e7199813ce75a7f427c449acc3da81e1fe1e467a3b708b7e3"],[7254016,4096,"69dd86b9a76142b2adf4d81bfd6d5f5b603421a91d7a0ec69b7f7cf91f9fb0b9"],[7405568,4096,"0c76b652b15e760b2470ff8ab0f1ee282c4d9429f20699cfb167660f26d137a4"],[7409664,4096,"e2812236f6b95750f306fc2cc6117fb1f6b087080d2c02b667841c24e2c99854"],[7413760,4096,"a65be2d96e58e400017b593429c42a572b65b4087ae2fe07030c911a23b58d4e"],[7417856,4096,"47c211b4517503df12c364a2865fc1c53d591f494c9ef066f3fdb410a31088df"],[7598080,4096,"a8d66c94d24707aace1be49eaa75260aaf18d15d55e57f7723dc3b8deda12182"],[7712768,4096,"465033fd66f4a54c8059fe770fa57c6f9b2690320090f4d35bc0cbb77328bb2b"],[7811072,4096,"00ffaa3d3ed12b1d26db5c3bc976fb9075f287729fb51b0660526bc8da556f55"],[7843840,4096,"b4b916bdaa6149fb6a111ca608c7a9487238943ac22e3e16ff4ed1f70f1f7551"],[7847936,4096,"b151bf6028c6aadbaef3559f324191cf06bb29aceeff868c4cc51309c3d97e63"],[7913472,4096,"51bd1775de78d29f9ea581873c28b48d0bf6692b14e0885c63293b3e62c254fb"],[7917568,4096,"37368b836a9ce8f23d454d35051878ec69cfd88bd4c0b066fd2fcde009246a02"],[7921664,4096,"5e7459f2b5a306bebe58ed1e61071bcd1b9c5570cbe609415c13db457d458a3a"],[7933952,4096,"4d78293f2128cae7a083d6f39b3d1173eb1bc92ba3188f8e7dffb854de6a8b36"],[7942144,4096,"183802ffa3470e1f16186b12937eaede50588280bea9a1645919e285be231bd2"],[7958528,4096,"a71090a30955b01c094179525380ebc6be5e27ede7a8997b5d502fe75914aa8c"],[8138752,4096,"b5ef6832e40f600ef59ae0b6e452e8de35228de71cd644bdc3fe85ef8497ac0d"],[8142848,4096,"b1a1c83cfd6da27749f9cf4532bfea4c0c0b62fe1f97e27aa6db95dc31375b36"],[8146944,4096,"d8653f84a4ac862dfd659d07a031ef07f5c44a700045914c8a1052f49ec49ce0"],[8171520,4096,"032e6305bbcf30d319dec16fa8bfeeac5dc5963e35439688d6942e769db39cea"],[8175616,4096,"77ff5fd3e3a7b6f6950f36af7f7bdf521a9489c4fb12d660dfbb91eb0a7dcaa4"],[8192000,4096,"125f7426d22bae2a6e35918738d8af321c26a9dea4c9b94374ebd42c98866dc9"],[8200192,4096,"6f94f30fc8cfced2a0b2f765fc2b2835bee7f671952c8e6e67bbdd9768d4b1e4"],[8216576,4096,"aa9e54b15f01327811d99b03e4f7d7dc5677452161cf53361301f424b45f34ba"],[8245248,4096,"23e76b01cee484437ab62ea4decae4ea46222ff925080b391a5fb2480826efde"],[8286208,4096,"08661451e2ff87b35ba00c0bed7135e4efd04495831dbc74b9f1e7591a362462"],[8327168,4096,"0032c7063fcfa6e7ed3e0070043fdb74d182370ac6777c031c7bc403c3a17a5a"],[8347648,4096,"92af4272c86429d0b8abb97905035eb7db8830ba18408d8159bcd341d2b8e1b9"],[8351744,4096,"4b45e0169b35515923162306aa193f496288460d7dff0a2c47efc8a51155de19"],[8364032,4096,"7b95293e48e3a6bdd54ccdd60f455b3249b07f41a2af8bfb632201434e14359f"],[8376320,4096,"32cf5690557e11f1d489caed57a537325c62496a0b230bab752741fd091e8cc7"],[8400896,4096,"416c41eed898b3aab7e09142ee3e6d1ef344ea748faab8f4cb0c418f294ef39c"],[8421376,4096,"6b3dcbef254b376a656637798f59ff08bca94e08fd263201ae36236f9c5e9e53"],[8425472,4096,"40b1ac0e918fbccefdd59af003c2fc9503ff0ae684983d0baebd4b5a339678ce"],[8429568,4096,"d47c8c8e93b9532a362647a44da4527186f2c57ade1da2b23a832606fcb32c25"],[8650752,4096,"7a1d6884f975764e5a505e25b8d79ecc54d5696ae166dbe8087997fd713574c3"],[8708096,4096,"369c7ff702ff1a33111df1bed2e7279a3bacf34ed02f638b2a18723beeec42dd"],[8794112,4096,"50d3775071de9794568e0e5d3c824365daa840df61169680664a950df3312540"],[9707520,4096,"7e32d9e76bcbbadd9e8b16782c949607732b587b596c5f35cfe5e0d1be71e391"],[10006528,4096,"e63e80de0db02e8583391fdc5f736c7c6c607591666fcd8c4e65397f69775857"],[10022912,4096,"a6db716c8f52c2cc3e1b8ce9217b4ea4570ddfc405993fc4106d5c7e05269fd9"],[10027008,4096,"9acaa4f9f77db1a36bffa712f7d8f0dcd91433db9a9831fc5e353ec7220ee22c"],[10137600,4096,"3d005dbc5a70d33181736326d687d29498bde3fecd66baad8b7119afd59ec0ee"],[10166272,4096,"926fcc80dd3a2d68b8e414713c40ed9004dd0e98d7a0afe9a66a6a65d9d90d3d"],[10358784,4096,"065892e7190a553ded5d3261a9923871f362e4c3ed4dd4e504de5c2b3e840eff"],[10477568,4096,"a14e657d0701a0e4f09399e7b3dbc2a64ff74dabd0efa363a0b651769506bea8"],[10493952,4096,"69b73f9354c81b4aa40e6ca0777f485ba027d4c6c4fcc837a106fa26ff75d025"],[10498048,4096,"b0874b172bb34b2c978772a86ef3770a95414f8c1986dbd610d0e37d1186d6fe"],[10510336,4096,"0702a6c31f87e81901e01a1569ed120848eafc8dac907c16aef20d52779a8eb1"],[10534912,4096,"dba2c04e49b0e383b4160048efcd61dc9a4cea4775d016b877811860ba68e9ce"],[10752000,4096,"8ad58cf2713939adce4841e73e8b1ceacb78760c5e2d7a5589623b2fd5c522c7"],[11091968,4096,"2e3566320194f436c78b25202fc822427385f9789e9810d846c0de3adddcb2cc"],[11096064,4096,"d0c7c83a5f6efb38961742af987fdb95c5f7c121d090ce8485bf0467b1184d4f"],[11665408,4096,"88c2f2e0f57832f81e6b5a11b35a2b10c09b35cfca3fffb8018dbf8b89935bd7"],[11915264,4096,"67dc55e1d477ee3fb0963fe5a731e102a0ef334227d3bb79fa0010ab68f30d67"],[13471744,4096,"6811e3f6c2c6be97c11e3ae2a5616704505a855070b13ac779a0575e6163534c"],[14860288,4096,"19bd74d0d5c366db91375a79fd5a907972148529dad776c8f33209ac35f00154"],[14897152,4096,"1032217403ed71e831877e386fdef460604530e8ed8b6e1e3ee94319407dfa50"],[15892480,4096,"6a4ac2d7c89e2358441beefc2514eb4bdd371d5685f0fb157eb9471db2ec294c"],[24322048,4096,"34f7994955f35737c4f9c33edbdd82db6cc35e7fc6db042d400816669e7969e7"],[30760960,4096,"e1789838613e984c3b57e4ea3201dd02ae19ca7f3848ad6da7b3098ec15bccc9"],[30765056,4096,"c0edaa0f940fd40200ab84bed432d96ae0631fd8c289383519f12828e3ab265d"],[30781440,4096,"92877536bada274610395845c06249bff974b209cee9af30d1c804cb7e5a30c5"],[30785536,4096,"75d42dba8e310a850befa21c0adf238f0bbe8997e9611c23329517f92bf79346"],[34336768,4096,"fc8e3bd4b47c285a3476306f001e55a3d4709bf0d66653ef54c6767ee590ebe4"],[34402304,4096,"0fb3bdabaa9a7a656b4894bee7265a58ca7fad53ccea5f58582060dfb2dbd34e"],[34406400,4096,"e62c259d392f482bb5a713cbd6e2e126612ebe75c25913de8ba3bdc40a3055d1"],[34447360,4096,"ad85b36231219cc23c08c0e8a96cfff22c80f83524df91c1271bfd1492808923"],[55574528,4096,"06f536958dc68fdda89a0f2805ff3881564fbfc3ed7b89a8771e40465c4df237"],[55664640,4096,"198444bb2aae902f1d78bd9194f437ba419f9bbc7eb3d055d61543ea9414a552"],[8151040,4096,"235d42b153ba7c1d96c311f922b0a058cf77e32641bdd28a6c43454d2a1304c4"],[11108352,4096,"6b1b1d92f6babfc2670820247588efbcf1e19a3b1a94573f804286624a23775a"],[11579392,4096,"be99677f2463d7164604eb574bc5636f45d31cee01b437502858e6a4052025aa"],[1081344,4096,"8975f82adc58b903022a9ffefb2982315266a400b96ce2e1f4e2fb23ac04bdd2"],[1085440,4096,"f8dc6d4dbd57061f1d72eec9eb1f6becd216511da109b449a00281376ed4aef4"],[1490944,4096,"2bc964187ee4219b9865da20b8de5cae00359274e692acab28641feea4d8feea"],[2318336,4096,"396ff70373f9ba8ef9a35254d377e6937fcb4c80033dc2bf3ed060f222f89e33"],[2490368,4096,"2b328770e39724829d690223474985e17c86b9849f8ded4d29488fc643bc1b60"],[2502656,4096,"f8dac0d42826c64edc352c2df623e6b4859cc38c2d25ea8d41f60c9560bc054e"],[4878336,4096,"8e5a08199fba4191a016d05c19b0479c6740b06eff4dd9bf19d5f45f9a5193eb"],[4882432,4096,"58aa0fc82adeb7b54428fc4320f8b847329d8a66552ba97eb705bb365320ea11"],[5537792,4096,"dc0da72efdc23bafc0c7ff54a810e0df5abd727404144f4ecadc01efe44d3b31"],[5541888,4096,"d7d29a64a2eabccb97228f70b6bc9b44f07737da7ac77ff397200c61841d052b"],[7442432,4096,"3cb12e1b3a9b261d0bb856af9127fa3460217aaa94035fa0d58a0f15dfb67cfd"],[7667712,4096,"aa041d34da71e828e79f5fc80411b908be3a0e3c84bdb8aada1d89c08dbb7b63"],[8151040,4096,"235d42b153ba7c1d96c311f922b0a058cf77e32641bdd28a6c43454d2a1304c4"],[8261632,4096,"863e8585bfba9a603aecaddee39699ce9c72b97c881a5f6d24bfc0aa1a792900"],[8265728,4096,"ce31c4b5de2cf3f6d5852767ca47969c082d33e4d77d8ffdfbbf2e79fca034c6"],[8269824,4096,"50ff97e390d43addeab2e2df4f93cde6eaa08e3d4ca59ee45435c483bd9b0a3e"],[8273920,4096,"bc97544aad1b3f3143bba9bbe0fbe707dd11357ce75c5107eed9dbdeb634688a"],[8298496,4096,"594da8ffc804d245d9b799a54237ce01ae67eab5d409aa0f4a2ce31b264d11cc"],[8323072,4096,"f548230ac45804a7544dd53cce667c7c0767f193c41c02d3c5169d249bda024c"],[9089024,4096,"fa7433ce455293a822e0492ecd856e688ad6d98116ead20e9846cb4fbc2c102a"],[9547776,4096,"53e959ee52b0387ace4337bcbb69b5d2c105dbad0683b701a6698e1c4c0a8364"],[10080256,4096,"c1febec801a6b5736ff32c99b6404459ee64ef30660b3587ccdc754a414190a3"],[10518528,4096,"2415fb6166f2cac16ebf0e5cb348a2d4af521d84be1141248c03c4b1b22177c2"],[13414400,4096,"a4961ca20befc7036e5e0c3a1035fbd210a824dd76586a12f1c526003a586be7"],[14004224,4096,"add0fe7f3b4c6a2f90dc663376b750652cab06bd9739189b5d1d82f6c139ff52"],[128,64,"f2f948eea05f9f7c32c255a380baaacc1cad32579ef5c69bedbdbd8e4905fa35"],[14336,256,"8a7c16734ea1b33aac919b76de1088f1fbb8b45a5a7a274bdc749ce662c4f1f6"],[18496,64,"056da280ff3a28b372ed4042db69d710f56dcaa0bf6d5d110fdc9d88ecc1e8c1"],[34405476,3360,"fbd829e896bb75a7d21193cb9b4afc81dcfb5f27a6f759628ea112626d0e2169"],[59728204,968,"4b68993fdc4260574570299af42a5ea588c3787b8e6740e1a4ba80f4eff18cf9"],[1048576,4096,"2768bc9087e4911c8c611306106d8fd2b9a638d390476fe512910ae9e458fc53"],[1224704,4096,"2e7faa14d6fe7eab5a009de2bfe46629aa7faacb65b0ee348f5af4fb15468e60"],[1228800,4096,"1e7744c8ef9e8ba52c69183fc3a7062012be44d6d9dbad44174b7871265cdb50"],[1474560,4096,"1bb5700710923052a3f257532752cf3eef4dac434d6b046308cf9b5ba49a16e2"],[1490944,4096,"2bc964187ee4219b9865da20b8de5cae00359274e692acab28641feea4d8feea"],[3592192,4096,"f041751aee03e7b99f875a85b039423c10f64f2c5af7f6f20bae486ff1968a18"],[3596288,4096,"e9bea4100b0d334f27ac4e377992aaeb8cb02a7b19cb0827a971bc2900fb4625"],[3600384,4096,"21c087e77b70d53dc367978e70069f9846a51b48f74237ba84fe477277e3c81e"],[3604480,4096,"f5b0325823262db2bea9017ea4629cec6b342194ec251ecba90208d6ece615ac"],[3702784,4096,"351d60de280fd0c4ae4b2b16a910de881b82f259ad7eb2747b0f51ef12fa52f4"],[3817472,4096,"35341a1c5f99edd7620eeb8572116c13a3ff53bf7101cdc99791e33e9f4613d1"],[4014080,4096,"49ed6d18c47f3c0317d0cd3c9da49622b16e09e3591e64cd1fb07e96c1dbe5a0"],[4018176,4096,"dcd8f486b163ad17505acf62849fdddcbb8727466a889f592b2c513d2c834fa8"],[4038656,4096,"18fe1f552f60f2a464044b080fd9d9851c8614b2c98f3adbecfb30a99ee37912"],[6279168,4096,"6d241c42dc19cb877fc94198f09aeecb2988e6325f8895d9b0243b7954467987"],[6287360,4096,"9e3034ccb31428e973a11e5e55d44a2fa29d47c54685e51ebfe1a491b355ac7a"],[6291456,4096,"a39d5b6282961799165f37e71ad307be05ecda41998685aaf0a0779ab4516c62"],[6299648,4096,"f53bdf7dd24c57c7ada6b5dcf3c2682c1edc9e163b9e0256bf53d80a83a01dad"],[6348800,4096,"db7cd1c54882839f1c3f2712780dc52d0e34770e751f792c0d01750d42b1272e"],[6352896,4096,"a88bf46eaacff81839a6ed2e2b825792569ea3a57e51dd49d860c55075bbe6bc"],[6361088,4096,"a391c581ad34e6c855c7eb5d2b5d72ed31bacce72bb62ff4ef896fc2e4d7bf0d"],[6365184,4096,"8a25ca72f8f1ab74c70db195a7f79a932f697d13971f25faf8ba17ec09f139a8"],[6369280,4096,"94d2f5f44cf9f16c2a8164043f2714805aa881cc0a462584016a19c31058741c"],[6373376,4096,"ef28a9cc68cfa48a1a676c6d9c713201e183ab202e1bf1971d708cb829e2d230"],[6377472,4096,"84fb0ac3fe95ee55b8adeed09ebac4a028576bcfb20198834975d5740666b27c"],[6459392,4096,"0571f187df83f397759c1512b865d1e257e5d4ed7480add72a04a38cb9982526"],[7786496,4096,"e3358a3df88da576ed22ba61638ac85eb707a6447d3f7ddd0afd65253fcf94f1"],[7790592,4096,"9ef7f9872cdffa9d8358382ad6a5da404ef1d3d0304d3e0c0705d01c3670392b"],[7798784,4096,"4fc0e070c69deec4365c675155342df535b111c7c6c8481d43de5bd65a460227"],[7831552,4096,"8a41140b45743809358eeda54a30318b35b4a0a075b430049773e5f7406a5537"],[7835648,4096,"8842e7e2ecf0fd19c367b42398362ab1367c078c42b30a8c1398524595071d75"],[7839744,4096,"bdfa6c90050ced0a46114e78d7faf424380f521a50d623136973bc4957291dea"],[8019968,4096,"e332a4ce82dd9a82b31999a7c304df40a4a49d8e47a98ce26ee5300d34387380"],[8056832,4096,"c2554d4431a4c056d1d80d2122cfe48015cc1d8875ec6fc7236d3819dfade13d"],[8093696,4096,"fd468233510fee4a3190d1e666802fda2d25027e97699d8e115d616863afb382"],[8146944,4096,"d8653f84a4ac862dfd659d07a031ef07f5c44a700045914c8a1052f49ec49ce0"],[8151040,4096,"235d42b153ba7c1d96c311f922b0a058cf77e32641bdd28a6c43454d2a1304c4"],[8155136,4096,"f0d7026bb38f70d6bbda83b5bf8583c7ec1bebc922affa1a1624164365cbdf1d"],[8192000,4096,"125f7426d22bae2a6e35918738d8af321c26a9dea4c9b94374ebd42c98866dc9"],[8196096,4096,"603fc1d278774c2999069ad669c6df175e3183a448e9e8fa106c7a23022fcfb4"],[8200192,4096,"6f94f30fc8cfced2a0b2f765fc2b2835bee7f671952c8e6e67bbdd9768d4b1e4"],[8204288,4096,"fce08c858ac0ceb0dbf24ea4a70a6a357b2ce6f64f05a758c4ccfa3c3f5838bd"],[8208384,4096,"0204d9d58b8b5fe6a41af1a72120e04621eb278ad7c84a9d9f1beda679000eca"],[8212480,4096,"7cf294ced707076d0de1f1d119aa1f12fdcdfba6bd2bfb11a09edfac858d0a3f"],[8216576,4096,"aa9e54b15f01327811d99b03e4f7d7dc5677452161cf53361301f424b45f34ba"],[8220672,4096,"697d37388b318da9753228d521bd1773052e76929e38a46313fa771fd4472c87"],[8224768,4096,"7dba8c7d79a544f655eceb7462675b202e19fa0882aec3dc3f1e0d4942d71335"],[8228864,4096,"e37f5361d0dde78bdd89b4b07b1cd60d8afb2c854a5e97a07ef05f82781c0ade"],[8232960,4096,"52851bbd9c7e64a366374968a0d8596ff0c8624e948f6b77d6a8e9c92ff42441"],[8245248,4096,"23e76b01cee484437ab62ea4decae4ea46222ff925080b391a5fb2480826efde"],[8257536,4096,"219e2ce4ec6afb964e7efd63c092281b913ba3bb8e2d2aefbd2c6c7831bd0d91"],[8429568,4096,"d47c8c8e93b9532a362647a44da4527186f2c57ade1da2b23a832606fcb32c25"],[8433664,4096,"5214d97f248039b81d576a88c5e8eb89a079a76402508fc597947354e052eeac"],[9310208,4096,"499f837aea50c7b03fc65ece2e6c3d2844e8465efb500ee6948cf980c2c8990d"],[10092544,4096,"7e95d65db0934741e180f6b4381a295d235518c2701d8a988c9722585e712f6a"],[10428416,4096,"6b64d576401945c05caf1c4dd08090455f5e47304ddfc953cf23991d6a200a27"],[10485760,4096,"6a4d997c9991a3ad0a8dbd1cb85e139a03c853bce720fe7ffdaf17111c6cc28e"],[10915840,4096,"cd6e701742f331add5565167317fab48c25877cea9db4a315e805e00fcc51dc0"],[10919936,4096,"ca353cacb05da5e256b9048a45736643bc6e649556ac5188cad3e1497b4552f9"],[11108352,4096,"6b1b1d92f6babfc2670820247588efbcf1e19a3b1a94573f804286624a23775a"],[11276288,4096,"176a2128f72004661497e8c49bac599182d7e46a60d8fb0042c8d1c39dc74ad6"],[11280384,4096,"4b7754628d79b046c032f297e4579e87e1a75397fc7063537419b1264fe2408d"],[11579392,4096,"be99677f2463d7164604eb574bc5636f45d31cee01b437502858e6a4052025aa"],[11583488,4096,"88e128628be66a8ea89aa82abb5a53e39d082dc69963dc57ffb0f5f4de3b3112"],[11591680,4096,"6089930cf3222324c780968d9ff07802208a49ccddc54cd65f43251c20c6e562"],[13148160,4096,"3c3c65dee062d32c27e94e402154cd3747be0273245cb7ac03b87a6f0173c4ad"],[1048576,4096,"2768bc9087e4911c8c611306106d8fd2b9a638d390476fe512910ae9e458fc53"]],"segmentHashes":["f173a7d9a03fc2e7485efeac023ba197c43ee9c902ec1dd14552e62bd8feb92f","cdfcfcbed18b1c59f770390dccd05772d9ea0b9a997aa0ed063be31627589853"]},"segments":["AL8B4AAAAOoA8ADowAAM8RiAT+LMEZ/lARCI4AggQeIAMJLlwEGf5QQAU+FrAAAaCACg4QAgoOMEMJDkAyAi4AEAUOH7//86AABS42MAABqYAZ/lARig4wAgoOMEMJDkAyCC4AEQUeL7//8agDGf5QMAUuFZAAAasA8Q7g8AEOJPAAAabAGf5QAAiOBoEZ/laCGf5QIAUeEEMJA0BDCBNPv//zpYEZ/lWCGf5QAwoOMCAFHhBDCBNPz//zpIAZ/lABAP4QAQgOUfIAHiEwBS4wEAAAofAFLjJAAAGrAfEO4EEIDlEB8R7ggQgOUwHxHuDBCA5RAfEu4QEIDlMB8S7hQQgOVQHxLuGBCA5RAfE+4cEIDlARCg4yAQgOUIEJDlAQAR4xEAAAoYEJDlBwBR4w4AABoUEJDl0CCf5QIQAeDMIJ/lAgBR4QgAABrEEJ/lJECA4jAgoOMEMJHkBDCE5AEgUuL7//8aAxCg4yAQgOWEAJ/lHwDA44gQn+U6DwfuIACA4gEAUOH7//86T/B/9QAAoOMRDwfu0Q8H7k/wf/Vv8H/1cACf5XAQn+UAEIDlOg8H7k/wf/UE8CDjYACf5RD/L+FQAJ/lUCCf5V/wf/UAEJDlAgBR4fv//xoR/y/hA/Ag4/3//+rAvQAAE/8v4QAAEOCTQMkiUAIAALCUGQAAUBoAAFAaAGB6GwBAYBsAAMD//wAA/N8AOPzfoE/838CUGQCxlBkA1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1NTU1N/4ONEB8D75TUhA8AEAAEcsAZ/lABAP4R8gAeITAFLjAQAACh8AUuMpAAAasC8Q7g8gAuIBAFLjJQAAGgAQgOWwHxDuBBCA5RAfEe4IEIDlMB8R7gwQgOUQHxLuEBCA5TAfEu4UEIDlUB8S7hgQgOUQHxPuHBCA5QEQoOMgEIDlCBCQ5QEAEeMRAAAKGBCQ5QcAUeMOAAAaFBCQ5aQgn+UCEAHgoCCf5QIAUeEIAAAamBCf5SRAgOIwIKDjBDCR5AQwhOQBIFLi+///GgMQoOMgEIDleACf5dAQT+IAIJDlAjCg4wEAUuECAAAaZBCf5QAQgOUBMKDjRACf5eQwgOUgEJDlAABR4wIAAAoBEKDjX/B/9egQgOUNQKDhDlCg4TTQn+U0wJ/lPP8v4QTQoOEF4KDhHACf5RD/L+FgehsA4JYZAEBhGwAAwP//AAD83wA4/N+gT/zfAQAQ4GBqGwDxqRkA3/iI8N/4iPDf+IjwLen/X+tG3/iE0N/4hMDgRyBM3/iEwOBHACgE0AEoLNFkHvbRKeDdRgCYgWgbSpFCI9HBaBpKkUIf0QFpGUqRQhvRAZkYSpFCF9EYSYFgE0qJGhNKUhoWS5pCDtPCYL3o/18USd/4UPAt6fBPgbDf+DjA4EcBsL3o8I9ztjC//edBjoDgFY+A4O2wgOBgehsAeVsA4EBCDwB30ADgqJQZAHAtEQAYwioAHwIQ4GB6GwAQAAgAiZYZAHncJ+AAvwC/","7/MAgQFgACIB8B8BAmIfKRi/EykZ0RDusB9BYBHuEB+BYBHuMB/BYBLuEB8BYRLuMB9BYRLuUB+BYRPuEB/BYQEhAWIBSQDwkbxwRzGnGQAAaHBHLenwR8ywE6j/99D/G5gAKADwhoCd+FAAAAdA8IGA3/gUkRDuEK/J+ASg3ekYAcn4CADJ+AwAyfgQEBOtKEZRRgDwvPwAKETQO0jf+PCAQUoBaA+RQWgQkdD4gBARkdD4hAASkAjxKAAIkDVIB5A1SAaQD6gFkDRIzekAWgSQM0gDkDNIApBoRpLo+gAA8SQMjOj6AADwUP0GKB/RLkhP9IBBAGjI+AAAJkgA8Fz4JEhP9CBRAPBX+ChPACUPLRXQB+vFAE/0gFFAaADwTPgBNfTnASBJRkH4GAsD4ElGQfgYCwEgv/NbjwhgBOATqQAgUkYA8Ef42fgAANn4DBARSgDwmv0NSb/zW48DKAhiv/NPj0C/HL9MsL3o8IcA8CD4BkgDIb/zW48BYr/zT49AvwDwFvgAUBoABEj83wB8GgAAVBoAAAAaAABAGgAAABDgAAD83yDxGQAEYBsAOPEZAHO2ML/95wFEIPAfAL/zT4+IQgPSB+46DyAw+ee/80+PcEcAvy3p8EOLsEVLT/ABCAPrQBlAAcn4BCBMacn4CEBD+ACASGnJ+AwAiGnJ+BAACEYRRgDwAvwAKGfQAyDJ+AAAOEgBaAeRQWgIkdD4gBAJkdD4hAAKkAeoAPAH/QAoVNDf+MTAaEYCRpzo+gD6wgIhyfgAEADwV/wAKEbQBSDJ+AAAAPDa+AAoP9AnTChJIEYA8Hf8yLslTShGAPAO+cn4AAAS7jAPyfgMABLuUA/J+BAA2fgAAAcoJ9EA8L74sLHZ+AwAqEIS0dn4EAAHKA7RASAA8Dj7ULEWSADw3vzJ+BQAFEgAaNn4FBCBQg3QIEYA8OP4Eu4wD8n4DADZ+AwAoEIJ0QkgyfgAAL/zW4/J+BiAC7C96PCDML/95wC/AFAaAARI/N8g8RkAAAD83wAAGgAAABDgAHwaABC1urABqP/3c/4jSARqv/Nbjwy5IL/55wIsE9EfSAAhAWIJm93pBhIAKwi/GUaBYoFqwWIIvxpGAmMBIb/zW4+BYxrgCZgBLAzRWLECmQHwDwEBKQbREO4QLwGpASD/9zP/CuANSQEiACgKYgabCL8DRstiv/Nbj4pjCEgISwFqwmogRgDwmvwDOBDxAw+EvzqwEL3/9wb/AHwaAABQGgAAABoAEkgBar/zW48BKRjREEsRSRpGi2u/81uPE7lTHAAq99FqsQpqByoCv8pqC0uaQgbRCmsHKgK/AmhJa5FCAdD/99/+ASG/81uPQWJwRwB8GgDAvfD/AFAaAAAAGgDgtQtIDyMLSSgwDEoBkApIAJEA9WBQAPAB/jCxACAA8HX6ACgYvwEgjL0AIIy9AL8AfBoAAFQaAAAAGgA48RkAKrER+AE7APgBOwE6+dFwRwQq//T1r1H4BDtA+AQ7BDr/9/a/ACIEKQPTQPgEKwQ5+ecZsQD4ASsBOfrncEfU1BC1BEYAIhLuUB8HKUnRJyG/80+PAu5QH7/zb48I7hcvv/NPj7/zb48S7lA/Jys40QLuME+/82+PCO4XL7/zT4+/82+PEu4wP6NCAdEHJA/gFUkC7jAfv/NvjwjuFy+/80+Pv/NvjxLuMD+LQhnRCSQHIQLuUB+/82+PCO4XL7/zT4+/82+PEu5QPwcrCdEH7hUvB+7VL7/zT4+/82+PIEYQvTC//ecAAAAA/N8Qtd/4LMDgRy3pD1Dv8wCE//cy/4TzAIy96A9Q3/gUwOBHvegQQN/4EODf+AzwAADJixbg66094F0MEOAt6Q9Q7/MAjIKwzfgAwDBGAPAs/934AMCM8wCMArC96A9QGCIxRkH2DAPf+ATwAAARKX3g3/gowOBHASgH0S3pD1ApRgDwUP8AkL3oD1Df+BTgASgB0N/4EPDf+BDwAABxAHfgnaJ34KGid+CzonfgLekPUO/zAIyCsM34AMACqADwWv7d+ADAjPMAjAKwvegPUBC1BEYDRgMh3/gE8AAAxW984N/4JMDgRwEoBtEt6Q9QAPCv/wCQvegPUN/4EOABKAHQ3/gM8N/4DPBxAHfgeaOm4H2jpuCTo6bgLekPUN/4HMDgRwDwu/8AkL3oD1Df+BDgACgB0d/4DPDf+AzwwcKw4KH3X+Cl91/gSfdf4N/4JMDgRwEoBtEt6Q9QAfAl+ACQvegPUN/4EOABKAHQ3/gM8N/4DPBxAHfg7Z6m4PGepuApn6bgcLnf+CDg8Ect6Q4QIUYB8Fz8vegOEN/4EOCgQt/4DPDf+AzwxwB34HO9sOB1vbDgf72w4EFZ1PhEAn9ZLekPUChGO0YB8AD6KLEAmgLxgFIAIc3pARK96A9Q3/gE8AAAofo24BgoA9AyKAHQGSgD0RBLmULf+EDw4SNDQ9/4PPAXKATRC0iBQg/Z3/g08B0oBtA7KAvRC0iBQgbZ3/go8AhIgUIB2d/4JPDf+CTw3/gk8AAAwEsDANkbjuDVG47g9RuO4ABrAwAbHI7gBRyO4CMcjuDBG47gQEbf+EDA4EdtHAItBtEt6Q9QOEYB8Lz9vegPUN/4KODf+CjwLekPUAHwLv8AKL3oD1AF0C3p/EeZRgcA3/gQ8AEgcEeBTz3gzyRh4NEkYeAVVT3gLekPUCBGMUYC8Iz4AZC96A9QEUsIIg4g3/hA8IaYLekPUCBGAvC/+QCZgUK96A9QAdLf+Czw3/gs8AC/CJBoai3pD1AgRgLwrvkAmYFCvegPUN/4FPAAAJgcYeBDHmHgWUM64GFDOuBR9mDgLen+TyhIACQoTQRwQiwM0FX4NAAF68QGAPD++XFoATSIQvPQASC96P6PACcgTN/4hKDf+IiA3/iIkA8vKNAE68cAVPg3YEVoACCw9YBvBdBW+CAQRfggEAEw9ucoRlr4J7AA8Nn5WEUY0RNIMUZKRhAjzekAgChGAPAS/Ii5CkgA64cGKEYA8Mf5ATdwYNTnBUkBIAhwACC96P6PAiC96P6PAyC96P6PAGAbALDxGQA48RkAwPMZAABQGgCwlBkA/PMZAHC1DEwheAEpENELTQAoCL8ENQAmDy4L0FX4NgAA8Jr5BOuGAQE2SWiIQvPQACBwvQEgcL0AYBsAOPEZAAAhA0oDKDi/AusAYQhGcEcG1AXgLenwQQRGAGog8AIAIGIgasAHHtCgaMAHG9CgaQcoGNFgaQ1GDUmx65A/EtEKSATxJAcAJoBGwC4H0AjrBgAA9WBQqEe4UQQ29ecgakDwAgAgYr3o8IEAvwAA/N/wfwMAAmqSBwHVAikC2U/w/zBwR3C1C0oA64EQASMAJELqAWIA8SQBACAQLAjQUfgkYAP6BPWWQhi/KEMBNPTncL0AvwbUBeAYsxC1BEYSSNDpACMRQJlCGdEhaNDpCiMRQJlCE9EhagMpENFAaWFpgUIM0SBGAPAR+ECxBPEkAAMhAPBx+QAoGL8BIBC9ACAQvQAgcEcAv7z1GQASSUJoC2oaQAEqhL8AIHBHELWLaIRonEIV0ctoxGicQhHRC2lMagT7AjIDaZNCCtGKaYNpk0IG0clpwGlAGrD6gPBACRC9ACAQvQC/vPUZAMCxsLUFRgBqwAcR0ChGDEb/987/YLEoaADwHwAfKBi/EygF0WhpB0mIQgXRASCwvQAgsL0AIHBHaWkAIKFCCL8CILC9AAD837y1iLHCaLL1gB8N00RptPVAHwnYAWmKQgbSoUIE2ANok0Iov5lCAdIAILy9zRq19YBP+dOFaJVCKL+pQvTTSRux9YBf8NNBaBhGzekAJA8jAUoA8BH5vL048RkAcLULSwJGACAAJLT1gF8O0FL4JFAE9H9mtvVgbx5GGL9R+CRgtUIYvwEwATTt53C9BtQF4L+1OLMERtDpAAH/9zv/CLME8SQA//es//CxoGjgseBo0LEgacCxYGmwsaFpobHhaZGxIWqBsQDwPfiIsaBoBCEA9WBQAPCu+GCx//c//lixBCUC4AElAOACJShGBLCwvQMl+ucFJfjnoGgAIqFpsvWAXwXQUPgiMEH4IjABMvbnAfVgUdTpByUA9WBQo2qN6CYADyIGSQDwT/kFJQAo3NGgaKFp//eS/wAoCL8GJdTnOPEZAICxELUJSgAhBCkN0MsHE0YYvwP1gBNQ+CFAATGcQvPQACAQvQAgcEcBIBC9BkQRAAFGACAAIrL1gG8Iv3BHUfgiMAEyg+pwAPXn1NQHKAi/kUIM0AxLAyKZQk/wAwEIvwIhATgFKCi/EUYIRnBHE0Zv858zACvt0aL1gBKy9f4f6NgBIfHnAL8AAPzf4LECKAfRELUNTKJCvegQQAS/ASBwRwEoDtEHKQi/mkIK0RhGb/OfMDC5o/WAELD1/h+cvwIgcEcDIHBHACBwRwAA/N9AsQZKACEQKQbQUPghMAExk0L40AAgcEcBIHBHBtQF4AAiwLG5sQQpFdhwtQxLACKKQhLQA+sCZAAlEC0F0FD4JWABNaZC+NAC4EAwATLv5wAivehwQBBGcEcBIvnnAL8G1AXgLen4QwictPWAHwLSACC96PiDBUaABE/wAAAK0d34JJC59UAfmL9MRQPSpUIov6lFAdK96PiDqesFALD1gE/l0w9GFkYQRhlGOkaYRgDwMPgAKNvRp0Iov7lF19Op6wcAsPUgX9LTBfWAQY9CPL8H9SBQhULK0zIduPEADxXQUvgIOwAgo0Iov5lF0tOp6wMAsPWAX7rTACCo8QEIA/WAVotCOL+1QufSw+cBIL3o+IMBI3CxabEVKQvYkwUI0bL1gB8F07L1QB8C2CBLmkIC2QQjGEZwR/C1AvUgXAAkA/XAXoxCMNBQ+DRgMwUo0bbxYE8l0zMO4Csi2ADrxANfaDsFHdG39YAfGtO39UAfmL93RRXYZ0UD0gf1gFOaQg/TACOcQgrQUPgzUK5CCNAA68MFATNtaK9CAtDy5wE00OcDI73o8EDE5wAj+ucA2C8ALenwT4uwBkYBID6x3fhQsLvxAA8cvxWcACwC0Quwvejwjw1GFpkAKfjQkkYRRihGGkYfRv/3lP8AKO/RMEb/9wX/mLFqRihGUUYA8DX4ACjk0QAm6UYQLgrQMEY5RkpGAPBa+Ev4JgABNvTnAiDV5934AIAJ8QQJT/AAC8NFFNBZ+CtgACe39YB/CdAwRjlGKkZTRgDwVPhE+CcAATfy5wT1gGQL8QEL6OcWmGlGLCL/92z6ACCx5/C1T/AADpRGTPgE6wAlEC0Y0AAmD0YERkexVPgIO8PzA1OrQgi/ASYBP/XnRrG+8QoPEtBM+C5QDvEBDsL4AOABNeTnACC+8QkPBNhM+C4ADvEBDvfnACDwvQUg8L0AvxC1CMozsRDKhEIH0AE7AfWAYffnA0lB6gBQEL1B8AEAEL0AvwbUAeAABQDrATAA8WBAS7FS+AgbATuBQvnRUvgEDEDyFnEB4EDyVnEIQ3BHLenwT42wB0YAINezDkbBs934XIC48QAPM9AWnZFGEEYZRptGKkb/9+f+SLsN8QgKSEZZRlJG//eL/wi72PgAMAKYg0Ic0QjxBAQBIAsoB9Ba+CAQWPggIAEwikIQ0fXnzekAQ6pGACQQLA3QIEZRRkJGV/gkUP/3m/8BNIVC89AAIA2wvejwjwAkAZiEQhbQAJgAJ1D4JIC39YB/C9BARjlGSkZbRlb4J1D/95X/ATeFQvHQA+AG9YBmATTl5wGZACCMQii/ASDb59TULen4TwEkACh00AAqctAjK3DYDAVt0bHxYE9q0w0OAiTgLZy/3ekKyMRFY9IC8QwET/AAC0D2/3oAlDfgZGjnB1fQJPABBwIkZ0VT00dFUdIu6goEjEIk0d34AJBEGTVGPbEZ+AF7AT0U+AGLuEX30EPg3fgsgAbrDgleRgLxCAV+sVX4CEwk6goHj0IG0UxFBNIvaDxEpkXA8IyAAT4cNe7nAJwL8QELHDQAlJtFJtDL68sEUvgk4F/qznUZ0b7xYE8W00/qHmXgLRLYAuuEBKZo9QcN0Q7wAgUINa5CCNMQLp+/dUZv8x81dxm39YBfpNkCJCBGvej4jwMk+udP8AAKQPb/fk/wvwtP8AAImEVO0MjryAVS+CVAJOoOB49CQ9EU8AIHb/MfNE/w3wbN+ACABlUA6wQMAuuFBU/w+ASM+AFAT/DwBix4jPgDYE/wBAYG6kQEjPgCQAPQjPgFsIz4BKDV+ASADOsHBATxBA5P8AAJufEgDwbQKPoJ9AnxCAkO+AFL9efd+ACAQPb/fqxoB/EIBqZCB9IM6wcEAjeE+AmwhPgIoPLnCPEBCK7nACSf5wQknedwtUVJDGgFaEZpIEYpRjJGAPAN+yBGKUYyRgDww/kVsUS5AS0G0T1IACG/81uPAWC/81uPJLkBLQS/OUiGQhrQAiwE0QMtBL82SIZCPtABLAi/Ai050KxCBNFgHgIoNNMDLDLQLUgAIb/zW49BYL/zW4+BYCTgKUgAIS1Kv/Nbj0Fgv/NbjxNoEmmC8AEEHEOD8AEDCL9uIRpDCL9tIYFgIUmy+oLytPqE81IJWwkJaBpDASrBYAjRObER8AECBNG/81uPAWC/81uPcL0TSAAhgmjKscRovLEU8AEDT/AAAxPREUsdaAAjpUIO0QVpD061QgrYv/Nbj0Rhaxy/81uPA2FC6gMjAOAAI7/zW49DYL/zW4+BYHC91G0BAEBiGwCDuLDgLb2w4DwiAgD+//8AKCkCALC1GklKaL/zW48YsxKzGEgAaAMoHtEXSARoACDNab/zW4/jQ5VCB9ENaixEEk2sQoi/EEa/81uPv/Nbjwtiv/Nbj7/zW4/KYb/zW4+/81uPiGEI4AAgv/Nbj4hhv/Nbj7/zW4/IYb/zW4+wvUBiGwDUbQEADAAhwG4v/P+wtR9MAShlaL/zW4800Z2z6rKKQjDRG0gBaAEpLdihab/zW4+pQijRF0kJaAMpJNHQ+IgDYWm/81uPiEId0RNIAGghar/zW48IRBFJiEIF2AAgv/Nbj6BhASAL4ADwGvhYsWBov/Nbj6hCBtEAIL/zW49lYr/zW4+wvQEgsL0Av0BiGwC0HgIA1G0BAAwAIcBuL/z/JEoAIBFoKbER8AMDAtER9QBfANlwR9H4+AEUKAPQ0fgUAgEoNNFJ8lAAAGgBKC/Q0fiQAGC70ficD0i7Qfb8UAhcKLvR+BgP0fgUPwO7QPbEE5hCB9BA9rUzmEIcv0HyanOYQhDR0fgkDwMoENHR+CgPASgM0dH4LA9IuRBoQBqw+oDwQAlwR0HyiDOYQurQACBwR9xxAQAPSQEoCmgPSQtov/NbjxPRk7ENSABomEIP0QIqBdADKgvRSGi/81uPOLGAtf/3nP+A8AEAveiAQHBHASBwRwC/1G0BAEBiGwA8IgIAsLUZTWxov/Nbj1SxF0kJaAMpBtFpar/zW48BKAi/oUIA0LC9qGm/81uPoEIZ0RBIAGhpab/zW4+IQhLRDUgAaClqv/NbjwhEC0mIQgnT//dl/zCxaGgAGxi/ASC/81uPsL0BILC9AL9AYhsA1G0BADwiAgAMACHAby/8/xC1ILkBKQS/G0uaQg/QG0sBKAi/Aike0AIoCL8DKR/QACKIQiDRATgDKB3SEL0USQAiCGjAsRDwAQMV0RFKEmgBKhDREEqKWAEqDNEKaIJCGL8AIgjgA/X/dKJC3NHl55pC3dHi5wAiCEi/81uPAmC/81uPEL0Av4O4sOAtvbDgKC4CADwuAgD4+///aGIbAHC1MUoBKDFLEWi/81uPHGgS0YmxIB8Q8QIPU9MsSABoiEJP0dP4CFQBIC2xFfADBgLRFfUAXwDZcL3V+PgBFCgD0NX4FAIBKDzRSfJQAABoASg30NX4kACgu9X4nA+Iu0H2/FAoXGi71fgYD9X4FG9Gu0D2xBawQgfQQPa1NrBCHL9B8mp2sEIY0dX4JA8DKBjR1fgoDwEoFNHV+CwPiLnT+AgEqEIN0RhooEIK0RBoQBoYvwEgv/Nbj3C9QfKINrBC4tABIHC9aGIbANRtAQAoLgIARvJwIMDyGwDQ6H8Qv/Mvj7/zW49wRwAoCL9wRy3p8EHhs0byeCzA8hsM3Oh/Pr/zL4+e6gAPv/Nbjy/RACscRhi/ASSZQhi/E/EBBSbQTR61+oX1bQksQCDR3Oh/ZQErheoOBIbqAwdH6gQHDEaIv0/w/zRvub/zW4/M6HVAXbHc6H9lheoOCIbqAwdX6ggH89AzRq5Gyue/81uPRvKALAEqwPIbDBFGmL8BIdzofz6/8y+PnuoAD7/zW48w0QArHEYYvwEkAipP8AAFOL8BJZlCGL8T8QEGItAsQCDR3Oh/ZQErheoOBIbqAwdH6gQHDEaIv0/w/zRvub/zW4/M6HVAXbHc6H9lheoOCIbqAwdX6ggH89AzRq5Gyee/81uPvejwQXBHAygEvwMpcEdwtUbycCxP8AAOwPIbDL/zW4/c6H9DzOhz7gAr+dFG8nguv/Nbj8DyGw4AI7/zW4/e6H9Fzuh0MwAs+dFG8oAjv/Nbj8DyGwMAJL/zW4/T6H9Ww+h1RAAt+dFG8owkACXA8hsEv/NbjyVwRvKIJMDyGwQDKSVwB9ECKAK/S/YtUM7ysACCQgLQvehwQHBHRvKQIcDyGwEIaAEw9dAIYEbymCHA8hsBACK/81uP0eh/RcHodCAALPnRRvKgIb/zW4/A8hsBACK/81uP0eh/RcHodCAALPnRv/NbjwAhv/Nbj97ofyTO6HIQACr50b/zW48AIb/zW4/T6H8mw+hyEAAq+dG/81uPACG/81uP3Oh/I8zochAAKvnRv/Nbj73ocEBwRy3p8E+BsIRGRPa/MACSwPIDANz4YOBEGtz4ZGAE8QEI3PhokAAg3PhscMZF3PhwUNz4RLDc+Eig3PhcIDi/RkUC0wGwvejwj0VFOL+nQvjSSvLgUMDyAQBEGgAgo0U4v6FF7tJG9t1UZBqiRT6/QPb/dGQaokLk0tz4QABAudz4TAAoudz4UAAQudz4VAAYsQAgAbC96PCPuBkJ6w4HBeuHBwLrQgJYRAfrggJQRALrwAAA8QgXy7EaRgCbACnC8QABw/WAAAi/T/SAAAHqAAFA8ggAz/b8cAi/GETCGQAgikKYvwEgAbC96PCPAJjA9YABACCPQji/ASABsL3o8I8t6fBPhbBG8nAjwPIbA9Pof6u/8y+Pv/Nbj1rqCwMA8FCBQvLUQ0Ly1UcDRLtCwPBIgRDwAwNA8ESBRvbUU8DyAQMbaAMrQPA8gQSQGvRAJRi/ASUJ0Q5GBJkXRlhGMkY7RgHwRfgxRjpGAuoBAAAmRBwA8G37ACx40QSbT/AACQAoddBC8pQxWVwJsQAmb+BC8tBBACZaWALxJAElKWfTEvADAQS/EWgBKWHRF2pA9nlCB/Z4QZFCWtMX8AMBBL/X+JQQASlT0df4VBEAKU/R1/g0gQRGQEYA8N76gUaEQg/RQPbEESBGjEIV0EHyanGIQg/QQPa1MYhCFL8AJgImC+BA9sQQgUUG0EHyanCBRUDw24ADJgDgASY4Rtf4PEEA8Jz8ELPN+AyQBPG4AE/wAAm5KBzTFPADAAKUGNFARgDwkPqQsdf4OAEA8Iv6aLHX+MAGULnX+MQGOLnX+MgGILnX+NQGACgA8LOAT/AACbb6hvLoQ0/qUhIQQkDwoYBG8pgisEbA8hsC0uh/cYHqCwM7QwvRv/NbjwSYwuhzC1Ox0uh/cYHqCwM7Q/bQApcAIL/zL48B4AKXASABkFlFv/NbjwORfNFG8qAmDCfA8hsGzPIhB9bof8W/8y+Pv/Nbj11FbdE8aNbofzKC6gUAg+oMAQhDDtFv6gQOv/Nbj8bocOtYsdbofzKC6gUAg+oMAQhD9NAAJL/zL48A4AEkFUZG8nAinEbA8hsCACy/81uP1tAEmFxGAplIQAOZgeoLAQhDAZmw+oDwQAlB6gAMT/b/cMDyAwBv6goBAUIw0FxFLtHK84FDvPEADwPQM7GYRQLRA+CBRguxmEaBRtLof3OD6gQBh+oKBjFDDtFJ6ohGv/Nbj8LocWtZsdLof3OD6gQBh+oKBSlD9NAAJr/zL48A4AEmukYcRgAuv/Nbj8rQACAFsL3o8I8AJk/wAAlO59f4mAEAKD/0SK/X+JwBACg/9EOvA5lA9sQQgUIF0ThGAPDV+wNGCLk35wAjAphP9GFxT/QAMv/3+v0AKADwhoADmUHyanCBQgTQA5lA9sQQgUJA0df4REHX+DgBAPCz+QOZiEJ/9BmvA5lB8mpwgUIH0QKZQEYiRgDwifsAKD/0DK9G8nggwPIbANDofwECmr/zL4+B6gsBv/Nbj1BACEN/9PuuRvKAIED2xBLA8hsA0Oh/AQObk0IIv0TwAgS/8y+PgeoLAYDqBAC/81uPUOoBAH/04q4CmND4YJCCbEBuufEADz/02a4AKj/01q4AKD/0064CmcttACs/9M6uApnLbktFv/TJrkpFP/bGrkhFP/bDrgKYQGxIRT/2vq4CmIBuSEU/9rmuApgAb0hFP/a0rgKYQPbEEoBtA5mRQgrRQ/L/c8HySVOYQgTZT/b/ecDyAwmj5kr2qyMDmcr2qiOg+wMDkUJP6lMQA9EJ64kC0gAQ4EDy6TIDmQn7AvJA9rUzmUJI9okDyPaIA6L7AyMUv1oJGgkC9sQTg0IA9sQQOL9P8AAJkEI4v0/wAAl25i3p8EOBsEfyWDfA8hsHuEIg0Ub21FDA8gEAAGgDKHnRRvKIKcDyGwmZ+AAAACht0UbycCANRsDyGwDQ6H9kv/Mvj7/zW48gRgDwhv8osSlGqEJY0AGwvejwg8bzgUi48QAPPdBP9v9wb/OfRsDyAwApRoZCR9BH8jBQgUI4RunTAPAl+QAoA0YYv0HyanO48QMPGL8DRkbyoCDA8hsAACsaRhi/QPbEErjxAQ8YvxpG0Oh/A7/zL48pRr/zW48Ws1xAINFA9sQTmkIp0EHyanOaQiPQQPa1M5pCFNECIyDgRvKAIEfyMFPA8hsAnULQ6H8gv/Mvj7/zW48L01KxYEApRjhGptEBIIn4AAAIRgGwvejwgzhGAbC96PCDAyMA4AEjmEXv0QwjzPIhAxtoGERF8uBTz/a7c5hC5NNA9sQQgkID0QbrhgDAABTgQPLpMED2tTNwQ5pCBtFI9okDwPaIA6D7AzAG4Ej2iQPA9ogDoPsDA1gIAfbEE5hCw9hG8owjR/b0ZMDyGwNA9sQXHngAJQAuGL9B8nxXhvABBqFCiL8BJTVCrtE4RIhCq9MBIBhwQPa1M0zy6RCaQkD2xBPA8jYABL9I8tIwwPJtAJpCBL9I8oBgwPJxAIFC//Q6r5HnAUYA8aACACChKg/TEfADAgzRSGgGSqD1AHGRQoS/ACBwR0EeCECw+oDwQAlwRwC/AP4DAAFGAPGgAgAgoSpJ0xHwAwJG0QhoI0qQQh/RSGsiSpBCG9HIayFKkEIX0QiLsPXwbxPRiIuw9YdvD9FIbEv2gDKQQgrRiGwaSpBCBtHR+JwAGLlIaLD1AC8B0QAgcEcIaklqFEtKHppCBtgZIkpDkEIEv0D2xBBwR0Dy6TKRQgG/R/IwU5hCQPa1MHBHTvZgI1FAWEAIQ0/wAAAIv0HyanBwRwC/bXA0IGF2YzF0d29zEAACAKJwPQoQtTJJACAKaAL18FOz9fBfCtkS8AMDB9ELaCuxE/ADBALRE/UAXwDZEL3T+PgBFCgD0NP4FAIBKEHRSfJQAABoASg80NP4kADIu9P4nA+wu0H2/FAYXJC70/gYD9P4FE9su0D2xBSgQgfQQPa1NKBCHL9B8mp0oEId0dP4JA8DKB3R0/goDwEoGdHT+CwPsLkIaJhCE9HS+Bg/ACBA9sQUo0Icv0HyanSjQgrRCWiRQgi/GEYQvUHyiDSgQt3QACAQvUD2tTSjQq7R7+fccQEALenwQQRGAPA2/2C5BPZ4QED2eUGIQgbTFPADAAS/1PiUAAEoAdC96PCB1PhUAQAo+dHU+DQB//cf/wVG//d4/wAo8NCoQgfQQfJqcIVCHL9A9sQQhULm0dT4OAH/9wz/qELg0dT4NAH/9+z+ACja0NT4OAH/9+b+ACjU0CBGACEA8FD4ACjO0ED2xBCFQhbR1Pg0AUBo1Pg4EUloiELC0bD1AH+/07D1gC+82EEeAUC50RtJv/Nbjwhgv/NbjxhPT/AACAAmCC6t0LgZv/Nbj8D4BIChGb/zW4+/81uPxWC/81uP0fg8Ib/zW49CYb/zW4/R+DQhv/Nbj8Jhv/Nbj9H4RCG/81uPQmABIr/zW4/R+DwB0fhEEQDwXPgENtLnqGIbAC3p/k+IRoFGAPZ4QQAgQPZ5QpFCRNMZ8AMBQdEhSAAkT/S8dQ3xBAqDRggsKNAJ6wQAQkbQ+Dxh0PhEcTBGOUYA8M75SvgEALixAUYAIFlFJtgR8AMCI9ETSAhEWfgFEIFCCtG48QAPBNEwRjlGAPAT+hCxEDUENNfnACC96P6P3ekBEgAkCUgTGAhEi0JP8AADmL8BI5BCmL8BJETqAwC96P6PR6OP/7iNbAC4XHAA8LUUTAAqFEsIvyNGDEbf+EzAVPg8XwAmDS4I0CDEHPgGcMVRU/gmcAE2PUT054RrACMjYIBqC0wDYAHxFAAISSgrBtAKseVYAOANRsVQBDP25/C9MPYZAPz1GQDs9RkA4KUBAGT2GQABIXHnELUOS1xov/Nbj5RCE9HaaEHyanS/81uPokIM0Vppv/Nbj4pCB9HZab/zW48IGrD6gPBACRC9ACAQvQC/qGIbAC3p+EPf+GyA2PgAQL/zW49cswVGACdA9sQZCC8m0OgZCOsHAdD4NGHKaL/zW49KRQK/ymm/81uPskIW0Uppv/Nbj9D4PDGaQgG/SWi/81uP0PhEAYFCCNEwRv/3zf1IRQK/BDdwaKBC19AAJCBGvej4gwC/qGIbAC3p/k8WRgxGg0YC8ZgH//fD+AElmS/A8MSAgEYW8AMAQPC/gHdIcmkA9fpRikIH0VhGIUYyRgOwvejwTwHwNrhxaYFCH9FYRv/3mv2BRkD2xBCBRQLR//fv/dCzuPEADzPQufEAD33QQfJqcIFFHL9A9sQQgUUE0UBGACEAIv/3lvgBICjguPEADwDwioAE8bgAuSjA8IWAFPADAEDwgYBYRv/3bf1B8mpxiEIcv0D2xBGIQmbR//e//QAoYtBARgAhACL/93P4XOC58QAPAtFI4E/wAAgAIAGQBPG4ALkoQNMU8AMAPdFYRv/3L/3Is0VNACdB8mpzQPbEGs34CJAILy/Q6BlBaL/zW4+xQifRwWi/81uPSUUi0ZlFGL/RRQnRQWm/81uPoUIZ0cBpv/Nbj1hFFNEgbjC7oG0gu8FGqEYdRv/3eP0rRkVGyEbd+AiQKLFIRRi/mUUV0NFFE9AEN83nIEYxRgEiAPBP+LixIEYxRgDwpviQsSBGMUYAIv/3rP4BJQzgQPbEEIFFC9EraL/zW48bsdv4BACDQgTQACUoRr3o/o8AI0HyanCp9sQRqesAALH6gfGw+oDwSQlACUAiQeoACiBGACH/9wz5BUaK8AEBACgYvwEgAC8YvwEnOUPd0QGZCEDa0ED2xBAhRoFFCL9G8AIGQEYyRv731v/O58BLAwCoYhsA8LUA8bgEACO5LD3TEPADBDrRAfGYBJksNtMR8AMEM9HR+DzAHU2s8QEErEIs2BzwBwQp0RpMAfEUAxpPACWmRigtCNBcWQqxflkA4HZGBDW0QvXQF+AWTgAqE0xlRhNLCL8jRjwxACIE4FP4IkAEMQEyJUQNKgnQDGisQgK/tFwEWaxC8dAAIxhG8L0JSGBEhUIYv0/wAAxjRvXnRnKT/+ClAQBk9hkAMPYZAPz1GQDs9RkAuI1sAAppcrlwIpUqBNKLWAQyACv50AbgQCFwKQXYQlgEMQAq+dAAIHBHASBwR9TUcLUERkf2MDDA8gEADUYBaE/0gABKHhL1lX8A8oKAEfADAn7RACx80BTwAwJ50RT1T2920gEtdNhP9ukS1PioC87yNgKQQjTR1Pisa032ViPR+CQRT/SAAHIez/b/c5pCX9gW8AMCXNFKHhLxEg9Y2BHwAwJV0UTyUDIIaMfycnKQQhbRSvLAIItowPaLAADxEGKTQg3RS/IAA8poxvYDA5pCBtEALRi/APUQAElogUIC2U/0gABwvULy0EAxWE/0gABKHhLxJg8r2BHwAwIo0QhqoELt0chpACjq0TBGAPAh+AFGT/SAANmxAykIv3C9QvLoQDBYASjb0ULy+EAwWAEo1tHU+NAGACjS0T2x1PikAdT4mBFAGrD1AA/J0U/0AABwvbC10PgUUoZGACAKLXDYASFA8ilyqUARQmrQR/LcEk7y/hPA8gECz/b/cxFoTB6cQl7YEfADA1vR0fiQAAAoQPCMgNH4nA8AKEDwh4AQaIhCQPCDgN74ICIKLQPRQPa1MIJCetGl8QoB3vhMArH6gfFJCYhCcdhC8thAXvgAAAAoa9FC8hxQXvgAAAAoZdFC8iRQXvgAAAAoX9FC8jBQXvgAAAAoWdHe+AgCAShV0ULydDDe+FQS3vgMwgotXvgAQA7RjPAGA4HwAwEAIgwsT/AAAAi/AyBR6gMBGL8QRrC9ACABKQTRvPEDDwi/ACwA0LC93vhYAggoL9FC8iAwXvgAAFC7QvIoMF74AAAou974QMLe+EQS3vhoAgEoHdEVubz18G8U0AMtCL+89YBfD9AFLQi/vPVwbwrQCC0Iv7z1AF8F0AAgCS3S0bz18F/P0WBGveiwQAHwersAILC9T/IOM0Iez/b/c0/0gAGaQifYEPADAiTR0PiYIU/2/nzQ+JwRz/Z/fFMeY0UX2BLwAwMU0UseY0UR2BHwAwMO0dD4pDEC9QACk0II0dD4qAEB9QABiEIC0U/0AAEB4E/0gAEIRnBHAChT0C3p8E+DsAZGi0ZIHk32ViHP9v9xiEJE2BvwAwBB0Uby0CUfRhRGwPIbBQEhv/Nbj1XoAA9F6AASACr50b/zW494u/73u/2wQiXRRvLYKsDyGwra6QABcEAIQwPRmvgAEckHGNGw+oDwT+pQGQfqBABEHFhG//fg/jS5B0YgsULylDAb+AAAgLG58QAPA9BP8AEIivgAgQAgv/Nbjyhgv/NbjwOwvejwT3BHQvLQQFv4AEBgHhDxJg/m2BTwAwDj0QEgAy8IvwIgIWiBQtzR4GkAKNnRT/KHMAMvz/b/cAS/SvLfcM/2/3AialEegULL0hLwAwDI0QMvApIF0dv4TAKw+oDwQQkA4AAh2/ggArnxAA8BkB/Qmvg/AACRgUK20drpCwEB8Gz6AZmBQq/R2vj8AE/wAQhYRQG/2ukCAQKaUEBhQAi/UOoBAKLRAJna+DgAh0Kd0Uby4DCIRsDyGwD4If33iftG8uAxAy/A8hsBD9ECmADwjP6AubnxAA8/9IqvAphG8tghwPIbAQDwGP564AKYAPBn/QAoatBG8uAwwPIbAJD4PwCARX/0ba9G8uAwwPIbANDpCwEB8CH6AZmIQn/0Ya9G8uA8ufEAD8DyGwwN0Nr4LADc+CwQgUJ/9Fav2vgwANz4MBCBQn/0T68Cmdz4OAC4QgS/3PicAAAof/RCr0Ly0EBb+AAAoEJ/9DuvIGqIQn/0N6+58QAPN9Dc6QQB2ukEI1lAgOoCAAhDf/Qtr9rpBgHc6QYjEBpz6wEA//Qkr9z4IADa+CAQiEL/9B2v2vhQENz4UCCKQv/0Fq/a+MAQ3PjAIIpC//QPrxDgufEADz/0Dq8CmEby2CHA8hsBAPAC+QAoP/QArwLn3PggAAAoP/T+rgMvFL/c+FAA3PjAAAAoP/T1rgEgT/AACIz4QgBhRvgijPhBAIz4PgACmMzpAGjM6QIEUEb998n6DCDK+PywzPIhAABowEPK+PgA1eYAKFzQLenwR5SwRvLYSQVGQfKHMAxGwPIbCYFCA9jZ+AAAqEJH0Uby0CYBIcDyGwa/81uPVugAD0boABIAKvnRv/Nbj9C5RvLYIMDyGwDQ6QABaEAIQwvRRvLgQEby2CHA8hsAwPIbAU/0hHL994f6ACC/81uPMGC/81uPRvLgSsDyGwra6QABaEAIQxPRDCDM8iEAAGja+DgQ2vj4IMBDAjmAGgIpDNhP8oxiwPIZAlL4IRAJ4AAgFLC96PCHACBwR0r2ICHA8kQBACaIQhLSmvgAESdGyQcO0UT201EnRsHyYgGg+wEBtOuRHyS/p+uRFwEmAOAnRtn4AACoQiHQR/JYMAAhwPIbAIRCIEY4vwAgOL8BIQHqBgEBKczRDfEICCpGQEYAI83pAHoB8Kn5RvLoUEFGwPIbAEgi/fcf+sn4AFBG8uhQAC4Yv1ZGwPIbACFGOkYzRgHw3voBKBbR2vgsEE32AFDa+DggTPJPM8DybQCZQoS/TvaAYMDyNgADKgS/TvaAYMDyNgCU5wFGR/JYMMDyGwCEQoi/IEYAKRi/IEaI57C1DUYERgDwIfipa4hCG9HU+FQBwLnU+DQBAGrpaohCEtHU+DQBQGopa4hCDNHV6QQB1Pg8IVFABtHU+EQRCBqw+oDwQAmwvQAgsL3wtYGwT/YmEgRGQR7P9v9yACCRQhzYFPADARnRIGnAskEoFNHU+JQAASgQ0dT4jACw9QAvC9HU+MAGQLnU+MQGKLnU+MgGELnU+NQGELEAIAGw8L3U+DRx1Pg4UThGAPBI+wAo89AGRmkeACAR8aIP7tgV8AMB69E4ailqiELm0XhqaWqIQuLR1PjAEDBGAfDp+AFGACAU9U9v2dIAKdfQ1PhUDAAo0tEgRv/3CP0BRgAgsfUAD8vRr0LJ0ChGAPAY+7BCGL8AIMLnLenwT42wBkb/95X/A5AQsdb4VAEgsQAlKEYNsL3o8I8LqTBGACIAJQDwtfgAKPPQBvW8eAb1onoG9Z55BvWadgqpCKoGqwEnDfEsCwAkVvgkAAhgWfgkABBgIgFa+CQQGWBbRlj4AiAAlQDwcPkAKAKQAPCOgPkHT/ABBAmpB6oFq0/wAAfi0U/yqGNP8txmDfEoCw3xIAwGrAEgwPIZA8DyGQYAISRoAetBAgSQRvIwYMDyGwBP8phpAOuCAtT4PIAAIL/zW4+QYMDyGQlP8AAKv/NbjwTrCgfH+DyAGfgBW9z4AOBO+AWAU/gKUArxBAq68TQPqETt0d74OFAAJy9g3vgoUC9g8FnlGQQ3KC9oYfnR2/gAcEbySGDA8hsADfEkCw3xHAw9ar/zW49A+CFQRvJQYL/zW4/A8hsAfWq/81uPQPghUEbyWGW/81uPwPIbBb/zW48DmEX4IQABIb/zW4+/81uPF2C/81uPv/Nbj8L4BOC/81uPv/Nbj5Rgv/NbjwWsBJhf6sBwT/AAAInRAp1A5y3p8EOERkf2MDDA8gEAA2gAIF8eF/WVfwDyzIAT8AMHQPDIgNP4JHF7HhPxEg8A8sGAF/ADA0DwvYB+aPtoACsA8LiAE/ADBUDwtID1Q6tCAPKwgLhohkIC2QAgvejwgwPrBg4M9dJ4DPXMdQAnASbB6QA+7FmgB0/wAABA8JqAnEIov6ZFwPCVgK7rBAOz9QAPIb8E9QAEDGBY+Acwo0LA8IiAE/ADBEDwhICeRSS/rusDBLT1gB980wP1gBPwB0/wBAdP8AAGC2DT0dz4oEF8saAHT/AAAGzRnEJq06ZFJL+u6wQDs/WAD2PTBPWAAwtg3Pj4QAAg3Pj0kAAsWdAU8AMFVtEU8REPU9ip8QQFFfECD07T4GhIRZ7RpWgAIAAtR9AV8AMERNFv6gkUpUJA2GdGV/jAj7j1KA8Yv7jxAH800Qzx6AbMRjRooAdP8AAAL9GcQii/pkUr067rBAOYRSfYBOsIAwtgOGhARX/0dK8oaKBCBL9oaAAof/Rtr6hoQEUEv+hoBCh/9GavEDUQNwQ2vPEBDNfRKrFP9AAAwukqmMLpKAkBIL3o8IO48ax/x9C96PCDLenwR0ceT/AADBfxug8O2BDwAwcL0U8eF/GaDwfYEfADBwS/0fg84F/qTncC0GBGvejwhx9ovkX501xodEX206TrDgVF9rhEwPJwBKVC7tPd+CDASvLgWk/y3Gd0RE/yqGgcYE/yBHMB8RQFACbA8gEKwPIZB8DyGQPA8hkIvPEADwi/mEarWbzxAA9URhi/vFmjQiHRBDYoLvTRT/KYZwHxPAUAJsDyGQcraHNFAr+7XcNYc0UQ0Vj4JjABNgQ1DS6eRPHRckUH0QJsKrnCbBq5Am0KuUJtErFP8AAMpudP8jh2AfFwAgAnwPIZBvNdFWjDWJ1C8NEBNwQyCi/20bzxAA9b0Eb2ADdP9ABBwPIDB8z4CBDM6QB3AW7M+AwQRm7M+BBghW7M+BRQAm/M+BgghGzM+CBA0PhEgMz4JIDQ+FzgzPgo4MBuuELF0gm5ACjC0QApiUYYvwDxAQnM+ByQT/AADFVFP/Zhr0X2WxCEQpi/uUI/9lqvjkKYv41CP/ZVr4lFT/AAA5i/ASOKQk/wAAGYvwEhCvEBAgHqAwGQRU/wAAI4vwEiAeoCAQAgvvWAXzi/ASAB6gAMN+cJaQApitFAIUJYACqy+oLzT+pTHH/0LK8KHXApEUbz0ybncLUFRkbyMGDA8hsADEaBaI4aGL8BJkbqRgG/81uPAOuBAIFov/Nbj5FCX9EBaL/zW4+pQlrRQGi/81uPoEJV0WEeACAR8boPVtgU8AMBU9EoRgDwUvhG8lhhwPIbAVH4JhC/81uPiEJA0UbySGEoasDyGwFR+CYQv/Nbj4hCNdFG8lBhaGrA8hsBUfgmEL/zW4+IQirRRvYAMCFuwPIDAIFCI9JhboFCINLibkEeikIc0iFvgUIZ0kry4FChbsDyAQCBQhLSYWyBQg/SoGxF9loRiEIK2OBtQPb+cYhCBdggbBi54GwIuSBtCLEAIHC9YG2w+oDwQAlwvbC1QR4R8aIPRtgQ8AMBQ9FH8m0CAWjC8jQCkUI80UFosfUALzjRwWgDKTXRR/J0csFrx/JvMpFCLtFBbEv2gDKRQinRECKBbMDyAgKRQiPRAW+x8QEfH9FBb4myASkb0dD4nBDBuYRpR/JhYcVpw/JjEbX1h18IvwcxQmuKQgvRAmpBahBGAPDW/AJGIEYpRr3osEAA8BK9ACCwvS3p8E+JsA1GBEb/9zL8BkYAIC2xJrHU+FSBuPEBDwLZCbC96PCPBPWedwT1onpX+CiwWvgokKvxAQER8boP79gb8AMB7NGp8QEBEfGaD+fYGfADAeTR1Pi4wdT4vDHZ+Agg2fgMELzrAgBz6wEActLN6QQyIEYqRgaRB6nN6QJ8//cn/QAoZtDN+ASgACJP8AEKWEZJRkJFB9AE9Z5wBPWicVD4IgBR+CIQBfFEAywnAvsHM0/qAhIE9bx3ulgAkwer//fi/QAoRdBf6spwT/ABAk/wAArc0cX4nIAF8TAD2/hYAChiBOuIAND4NAGBaWliwWmpYgFq6WJP9AAhQGqF+EAgQ8NA8gEQqIcFmQOYBpoIGsXpBJuoYQSYYusAAOhh1PhUAUBFApgU0VD4KABYRRDRAZhQ+CgASEUL0dn4CABIQNn4DBCB6gIBCEOw+oDwQAlk5wAgYuewtQ1GBEYA8CH46LFpaQT10FBBQBjRKWlP9v51AmgAIM/2f3VTHqtCDdgS8AMDCtFB9gQgIFiw9QAPBdHQbEAasPqA8EAJsL0AILC9SvLec0Iez/b/cwAhmkIG2BDwAwID0dD4dBERsQAhCEZwR4FoATH50EXyQhFBXEEp9NHQ+IAQASnw0YFvsfUAL+zRwW+x9QAv6NNP9ItBR/IwUkFYkULh0UTyhFFA8ukyQViRQtrRRPKsUUFYsfUAX9TRRPK0UUBYoPWHULD6gPBBCcznACkA8I6BLenwT4GwDEYFRv/3tP8AKADwgIFP9NBQT/b+ci9YACDP9n9yeR6RQgDydYEX8AMBQPBxgUH2BCAoWLD1AA9A8GmB1fjkEAAgSh4S8boPAPJigRHwAwJA8F6B1fjcAAMoQPBYgdX44ACw8QB/QPBSgchoAyhA8E6BiWgAINX4UDFKHhLxMg8A8kaBEfADAkDwQoFP9v52Wh7P9v9mskIA8jqBE/ADAkDwNoHV+EgBsPGAf0DwL4EH9QAIA/GAekNFOL9XRcDwJoFP9v5yBfXQUAXxoA4F8dAMT/AACc/2/1IAkFz4KWAAIKbxAQuTRQDyEoEW8AMCQPAOgQ7rCRACaLJCBL9CaAAqQPAEgYBosPEAf0Dw/4AB6wkQAmiyQgS/QmgAKkDw9oCCaLLxAH8Ev8BoBChA8O6ABvEAflZFOL9zRcDw54DTRkZFOL93RcDw4YBKRuBGufEADwzQ2PgAoPJFBNIK8QBwhkLA8NOACPEECAE68tFP9v5yCfEBCQf1AAgF8aAO2kbP9v9SufEDD6fRT/CAcE/wAHEDIsT4uADE6SwhRfJDIcTyWDF4aIhCQPCwgHhpsPUAL0Dwq4D4aQQoQPCngEH2cDA5aihEgUJA8KCA1/hMgAfx4APX+MAgACDX+MQQmEXA8JWAGPADA0DwkYBP9kAAwPJ/ADsYACCYRQDyiIAH9QADmkKYv5FCAPKBgEBGIkbX+NSg1/jQkADwfvgBRgAgACl00NT4wCBF9kBRwPLGAaL7AROx6wkBc+sKAUXyQEPA8okDT/AAAaL7AzYovwEhuesDA3rrBgMovwEgEeoAARbRSPaAUMDyWwCi+wA2ACC56wMDeusGA0nTS/IgM8DygQOi+wM2s+sJA3brCgM+09f41ABQRTnR1/jQAEhFNdHY+AwAkEIx0dj4/AEiapBCLNH4bEBFKdEF9dBQAGi4QiTR1fh0IQAgCrsAmkDy6TPE+JwAASCE+D8QT/QAIU/0AFUE8SQMxOkEggMiR/IwV0/0h1bE+BiQhPg9AIzo4ADE6QwxomPE+BygAOAAIAGwvejwjwAgcEct6fBPiLBF9h8n0PgMoM/2/ncK6wcGATe+QsDw14DHa7f1AF9A8NKAB2y39YdfQPDNgALxsAPC+MCgAJNN8jhTR2vA8gEDT/AACML4vHBB9kh3CvsHMwGTCvsH80/yVHfA8hkHB/EMBgLx0AcCkwDy1FMHkwDyBGMGkwDy3FMFkwDyDGMDkwDy5FMEkwebAOsIDlP4CJDe+NDFBptT+Aiw3vgARlb4BFmsQkDwj4AY9bpvT/ABBAS/SvLgVMDyAQSjRQS/TOoJBF/qhHR+0QD1+GOZRXrTvOsJBIi/sesMAXTZT+qLBaxCcNOx9WFPbdHe+OgVT/ThUzthQfYhQzlg3vjYRQWZ5Ro8YhX14V9R+AgQW9NjHhj1eH9P8A8FCL9F9thVBfsD85lCT9kE+wXzmUJL2N744FUY9Xh/JdFL9oAznUJC0QSbU/gIMAErBL/e+Ag2Ais50QObU/gIMBArBL/Z+AAws/GAby/RTfI4UwHrgQXA8gEDApwrRKNCJdMBm51CItgRYhLgR/IwU51CAb8Em1P4CDBA8uk1q0IV0QHxDwNTRRHTCvEPA5lCDdio9fh4BD9JRhj1+G9/9GavXfggC73o8E8A8P+8ACAIsL3o8I/U1I2wAihE8gBgQPbYYsDyBQAMkk/0AEIIv0/0gDIHkAiSAPVhMAS/RPYAAMDyDQAKkEry4FDA8gEACL8A9UhwT+rAAguQT+qAAAmSzekFIs3pAyLN6QAgakYCkAAgUvggMEH4IDABMA0o+NENsHBHLenwQ52wgUZP8mhwwPIZAJBGkOjcAA1GSUZoHgEo3MEx2BCvACA5RgAk//ey/wOuKEYxRv/3rf8AIFf4JBBW+CQgATQNLKLrAQEA60EA9NFARRjYAi0E0U/ygHHA8hkBA+BP8pBxwPIZAZHoyABqRgnxBAHIwmpGyfgAUJLoyADIwcn4EAAdsL3o8IMAIgApTtBDHgErS9hKfwEqR9EKfwEqRNEKagIqQdGLaQAis/WADz3TsLVK9gATQfZAHsDyAQMCKKP1SHwEv0r2ABzA8gEMwPIBDgS/SvYAHsDyAQ5P9ABDCL9P9IAzAutCBFH4JFBlRR7TAeuEBNTpAUV0RU/wAAQ4vwEknUJP8AAFOL8BJUTqBQRC6gQCX+rCck/wAQLi0AAsGL8AIAJGA+AAIhBGcEcAIr3osED554RGATgBKF3YTvaYILzxAQ/A8jYABL9A9iAwwPIgAIFCJL8CIHBHBCAAKkzQACtK0LC1SvYAELzxAg9B9kAcwPIBAED2/36g9UhxCL9B9v9+wPIBDAS/SvYAHMDyAQwEv0r2ABHA8gEBFGgDIKFCKNkdaAwbpUIk0lRooUIh2QkbXGiMQh3SkWiMRRrZnWis6wEBjUIV0tFojkUS2d1orusBAY1CDdIRaRhpAyPB9YACkEJP8AMAOL8BILH1gA8ovxhGsL0AIHBH1NSx9Xp/FdBA8ukykUIz0UfyL1GIQh3cRfbAUYhCBL9A9l4QcEdF9tRRiEIp0EbyxhEJ4EX2wFGIQiLQTPJQMYhCG9BG8qgRiEIEv0D2xBBwRxHgR/IwUYhCBL9A9rUwcEdM8oIxiEII0E72YCGIQgS/QfJqcHBHACBwR0HyiDBwR0/0FmBwR0D2tDNP8AAMmkIJ3ED2XhOaQhHQsvUWbz/QQPbEEwngQPa1M5pCHL9B8ogzmkID0EHyanOaQjzRsPXwbwi/sfWHbxLQofUHY7D1cG+z+oPzCL+x9QdvT+pTExvQsPWAXwbRK7FP8AUMI+BP8AYMIOCx9YdfHdFA9rUxikIZ2LD1AF8Iv0/wBAyw9fBfCL9P8AIMDuBP8AEMC+Cw9QBfGL+w9YBfBdGh9Qdjs/qD81sJ1OdgRnBHsfEAfwS/ASBwRwYoHL8AIHBHofGscKH1KAGw+oDwsfqB8UAJT+pREQhDcEct6fBPgbBIIR5GF0YERvz3f/gKnUfyVzDA8hsAhUIH2FfqBgAcv934LIC48QAPAtEBsL3o8I/Y6QABcUCA6gcACEP10djpAqla6gkAHL/Y6QSxW+oBAOvQmPhBAAEo59GY+EIAASjj0UBGAJEA8B74AJkAKNzQ2PicAMTpBLHE6QgF2OkLAdj4OCDE6Q4BQUaY+D8AImMqRsTpAHaE+EAAIEbE6QKpAPBs+MHnAUbQ+JwAAShL2JH4PgABKEfRkfg9AAEoQ9FIa7D1AC8/0XC1jmsDLj3RyGpH8jBSkEJO0QhrQPLpMpBCSdFIarD1AF9F0YhqsPWHX0HRkfg/IEj2gFDA8lsAACocv0XyQEDA8okA0fjAMNHpBmGg+wNUACB1G3HrBAU4v3C9S/IgNQAqwPKBBRy/RfZAVcDyxgWl+wMjkhtz6wEBKL8BIHC9ACBwRwAgprGR+Dwg0gcQ0NHpCUXR6QsB//eX/gJGIEYpRv/31f4wGrD6gPBACXC9ACBwvS3p8EeLawMrAtEB8cADBeDR+JwwLCcD+wcTUDMbaEux0fgg4L7xAA8cv9HpBqVa6gUHBNFP8AAMYEa96PCH0OkGdrrrBwR16wYE89PQ+CiAQ0Xv08RqT/AADKZF7NOK6gcEhuoFBk/wAAmIv0/wAQlDRU/wAAiIv0/wAQhU6gYEAtFY6gkE19HR6QuBT/R6fKP7AReh+wwWB/sMZk/wAAyo+wJ0yRt26wQETPEABobwAQZ2QnFAhOoGBI8bT/AwAaL7ARK0QbHrDgFi8QACgericYLq4nax6+JxZuvickD2xBYI+wb29ht86wQEpNNN8sBEwPIBBGEafOsCASK/wOkKPsDpBqVP8AEMlecTRgpGAPAAuAAoP9At6fBHF0YNRtDpABIERlHqAgAy0NT4NJC58QEPMtgeRgAgr0IT2Jax1ukAA1pAgOoBABBDCtHW6QIjUuoDABy/1ukEwVzqAQBA8MSAACBH9igywPIbAqL1+mGNQhXSufEADxLRAChM0CBGMUY6RmVi//c6/wAoAPCkgAAgvejwhwAgcEdIRr3o8IfAs9b4OOBO9n9swPI2DL7xAw810QIgufEBARi/ASEAI5VCiL8BI2VFetgZQHjRSvJ2Udb4wADA8gEBiEJv2AbxsAAG8eQMACJB9hlDXPgiEJlCZNgBMgQq+NEA8Ev5AChd0CBGMUY6Rv/3+f4QsQEgYGNe4AQgU+AAIAAuudBg4PBqTPJPMU32AFgAI4hCT/ACAMDybQiIvwzxAQi58QEBGL8BIZVCiL8BIwtCONFFRTbSlvhAAAEoMdHW+KCAuPUADyzT1vikACDwAQECKSbR1vioEIFCItHW+KwAsPEAfwjQvvEGDxrRsPGsfxi/sPUoDxTR1vicAAbxRAwsIQD7AcLTaFuxEWlJsRBqOLHS+BzgvvEADxy/UGoAKFfRAyC58QEPGL8AIGBjAtAAIMTpAABlYr3o8IehagAgACk/9FivxOkAAL3o8IeW+EEAASh/9DevlvhCAAEof/Qyr2BqhUL/9C6v1OkC4FhAguoOAhBDf/Qmr9TpBAJRQIDqDAAIQ3/0Hq8gatb4nBCBQn/0GK8ga7FrgUJ/9BOvMEb/9/P9ACg/9A2v8Gqha4FCf/QIrzBr4WuBQn/0A6+W+D8AlPhAEAgasPqA8EAJ+uaQagAopNDS+BSgAyCaRaDYnkWYv5lCnNi68QAPmdCQaZhCldhgRkFGAPAI+AAoj9AG8XAAQUYA8AH4KecCRgNoRvYAMMDyAwCDQgbTU2iDQgPTkGiw9QBPAdIAIHBHLenwQYSw0ukE6AAgbkbS6QhUd0bS+BjAzekCVM3pAIxW+CAwATC7Qoi/H0YEKPfR1mhG8ntzwPIDAwAgnkKYv59CDtjXaZ9CnL9F8tZTnUIH2EryWyPA8gEDnEKYv5hFAtkEsL3o8IGSakD2ekOaQvfYFesOA0DxAAUbGUXxAAXbGUXxAAcIJUZEwPIEBU/qxwcF64YGR+pTdxbrDAZA8QAFFuvDAwLrQgKh9QAxb0ET64ICb/MSAUfxAAOJGnDrAwEovwEgzOcAKFbQSvLRUcNowPIBAQHxDwKTQk3RCSJQ+CIws/XhX0fRATINKvfRAmgDKkHRQmiy8QB/PdOCaLLxgH850wNpWh6KQjXScLVI9okByPaIAaP7ARbyCBEBoevWAVkaT/ABARNGGL8B69YDQWuZQiPRT/JEfgLxAQwAI8DyGQ5B9hlEAOuDBl74IxB1aY1CE9F1awAhlUIQ02VFnL92arVCC9JVsaZCCNkBMwQr6dEBIQPgACEIRnBHACG96HBA+efU1NTUAAAaAABUGgAAQBoAsJQZAABQGgBgZhsAAAAQ4ABAGgAA8DbgAIAaAABAOuAAkBoAAFA94ACgGgAA8F/gALAaAADwYOAAwBoAABBh4ADQGgAAIGHgAOAaAACgd+AA8BoAAGB84AAAGwAAIH3gABAbAAAQjuAAIBsAAJCm4AAwGwAAoKbgAEAbAACwsOAAUBsAAAAQ4KG1XpkAsBLgqs9A5wDAEuCA8KLMAIAW4Mw0d9oAwBbgpkaXcwDQNuBDcduKAOA24AIdq30A8DbgDlMFQAAAN+CeObyWAIA44IdkWKgAQDrgBeG/zgBAPeDkdh7+AFA94NFK3UoAoD3g0btdMADQX+Cf5t/5APBf4LVfJPIAAGDgPLY0EwAgYODalrfeAOBg4EngYBwA8GDgCaztOwAQYeBoSuobACBh4D1jVNEAMGHgH4drrwBAYeBQ67m/AFBh4CIiXaMAkGLggiobdADQduAIGy0KAOB24HslSgQAAHfggTMQawCAd+BAHrjAAJB34EXLjUcAoHfgACP5KABgeuClUAQtAPB64Oiy5xkAgHvg+S3FIQBQfOA8HPUKAGB84JY5smwAcHzgLdMd5QAAfeC9I9PJABB94N9XuMgAIH3gGFqalgAwfeDWXUPsAEB94PnKYJIAUH3gFAQd6ABgfeCzqQXjAHB94I9KZ3IAgH3govk7OgCQfeCk6Z5AAKB94Mrc1bMA0H3g4aKwmwAAfuAyODnAAKCA4P01jL8AsIDgT0diHgAQjuB6rhZ9AACa4PCMaRYAIJ/gP4Y49QAAoODOpKaLAJCm4Jra8asAoKbgyWYpaQCAqeBw1OnbABCs4JUzReAAIKzgSnbrgwCwsOBJ3u2NAMCw4FfrKZoA4LDgllHanwCgyOD8R2DjobVemQ5TBUAF4b/O0UrdSrVfJPIJrO07aErqGz1jVNEAI/koljmybBhampZ6rhZ9mtrxq8lmKWlJ3u2NVAwQ4B2sGQAIAAAAZ/C4/9ryx/gAAAAAAAAAAJiid+CNrBkACAAAAPX36v4BKAjQAAAAAAAAAAC8b3zgyawZAAgAAAAQtQRGA0YDIQAAAAAAAAAACCl94FmsGQAIAAAAGCIxRkH2DAMAAAAAAAAAAHSjpuD9rBkACAAAAAX1fP4BKArQAAAAAAAAAACc91/gNa0ZAAgAAAAM8ZD1ACjR0QAAAAAAAAAA6J6m4GmtGQAIAAAABvXC+AEoG9AAAAAAAAAAAJj6NuDVrRkACAAAAEFZ1PhEAn9ZAAAAAAAAAABsvbDgoa0ZAAgAAAA4uWT0qvmgQgAAAAAAAAAAzBuO4AWuGQAIAAAAwOtAE8PrACMAAAAAAAAAALQbjuAhrhkACAAAABcoGdAdKB/QAAAAAAAAAADIJGHgea4ZAAgAAABARsL1Wf1tHAAAAAAAAAAADFU94J2uGQAIAAAALen8R5lGBwAAAAAAAAAAADgeYeDNrhkACAAAAK/ypBMIIg4gAAAAAAAAAABQQzrg6a4ZAAgAAACGmLD1gA8D0gAAAAAAAAAASPZg4AmvGQAIAAAACJBoarD1gA8AAAAAAAAAAPD/D/+QwA9BfRjFQEUAAAAASPzfAAD83wcAAABVVVVVDwAAAIAAAADfAAAA0wAAACwwNBQYHCAkKBA4PAwAAAAAXhoAAC8NAICXBgDobgMA6G4DAOhuAwDobgMAAEYFAACAAAAALw0AAF4aAMBLAwDYDgAAAC8NAICXBgCAlwYAAC8NAAAvDQAALw0AAC8NAABGBQAAgAAAAC8NAADKCADgpQEA2A4AAMBLAwDASwMA4KUBAN1tAACAUQEA/w8AAOClAQDASwMAwEsDAOClAQCAhB4AQEIPAICEHgAsMDQUGBwgJCgQODwMAAAAAFgbAACsDQCAlwYA2MoCANjKAgDYygIA2MoCAABGBQAAgAAAAC8NAABYGwAAawMA2A4AAABrAwAAawMA4KUBAFtZAACAUQEA/w8AAOClAQAAawMAAGsDAOClAQAALw0AgJcGAICXBgAALw0AAC8NAAAvDQAALw0AAEYFAACAAAAALw0AAMoIAOClAQDYDgAAZGBoSFhcQERscNTUDwAAANhdAAAPAAAADwAAAAAAACAFAAAQCQAAQAoAAIDU1NTUAAAAAOClAQBAGQEAAIAAAAAAAAAAAAAAAKkBAACpAQAAAAEAAAAAAOClAQBAGQEAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA7O7uzuzu7s7s7u7O7O7uzuzu7s7s7u7OE/8v4Q=="]};
@@ -300,6 +983,8 @@ async function buildImage(input) {
     risk: "Unofficial extension. Heat, loss of power or card errors can interrupt recording and damage files. To roll back, power off, wait for the access light to go out, then remove the boot card. Use a regular card or restore the previous boot file. BootDisk remains enabled.",
     privacy: "Processed locally in your browser. No uploads or automatic card writes.",
     footer: "Keep your ROM and generated boot file private.",
+    license: "License and source code",
+    credits: "Includes contributions from r-mod and Magic Lantern. No warranty is provided. The source archive for this release contains corresponding source and third-party notices.",
     browserTitle: "EOS R5 · SD boot file builder", drop: "Drop your main ROM here",
     choose: "or click to select a file", another: "Select another file", working: "Processing locally…",
     idle: "Selecting a file starts the local checks and build.", busy: "Checking the ROM and building the boot file…",

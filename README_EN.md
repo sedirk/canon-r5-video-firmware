@@ -4,7 +4,7 @@
 
 [![EOS R5](https://img.shields.io/badge/EOS_R5-2.2.1-24292f.svg)](https://asia.canon/en/support/0401103802)
 [![Release](https://img.shields.io/badge/Release-v1.0.0-187755.svg)](https://github.com/sedirk/canon-r5-video-firmware/releases/tag/v1.0.0)
-[![License](https://img.shields.io/badge/License-GPL--2.0--or--later-blue.svg)](LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
 Keep the native luma or RGB histogram and two-axis electronic level on screen after pressing REC in supported Full HD modes. Record longer takes in a single playable file. Both features ship in one SD-loaded extension and have different mode requirements.
 
@@ -64,4 +64,4 @@ MP4 requires IPB Standard, 8-bit SDR and 48 kHz stereo LPCM. The two-hour deadli
 
 Based on [r-mod](https://github.com/WhiteAvocad0/r-mod) and work from the Magic Lantern community. The [EOS R / R6 project](https://github.com/simoneluconi/magiclantern-eosr) informed recording research. Release organization follows [Nikon Z Astro Firmware](https://github.com/sedirk/nikon-z-astro-firmware).
 
-Software is available under [GPL-2.0-or-later](LICENSE). Canon and EOS are trademarks of their owners. This project is independent of Canon.
+Software is available under [GPL-3.0-or-later](LICENSE). Canon and EOS are trademarks of their owners. This project is independent of Canon.

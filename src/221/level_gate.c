@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later
+/* SPDX-License-Identifier: GPL-3.0-or-later
  * EOS R5 2.2.1. Only retain a level eligible for drawing and subscribed before
  * the press. The INFO writer and the dialog still use Canon's own checks.
  */

@@ -4,7 +4,7 @@
 
 [![EOS R5](https://img.shields.io/badge/EOS_R5-2.2.1-24292f.svg)](https://asia.canon/en/support/0401103802)
 [![Release](https://img.shields.io/badge/Release-v1.0.0-187755.svg)](https://github.com/sedirk/canon-r5-video-firmware/releases/tag/v1.0.0)
-[![License](https://img.shields.io/badge/License-GPL--2.0--or--later-blue.svg)](LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
 在初代 EOS R5 上，按下 REC 后仍能查看原厂亮度或 RGB 直方图和双轴电子水平仪。长录功能让支持的档位越过 29 分 59 秒，保留一个可在机内回放的文件。两个功能装在同一份 SD 卡启动文件里，适用档位不同。
 
@@ -62,4 +62,4 @@ MP4 使用 IPB 标准、8 位 SDR 和 48 kHz 双声道 LPCM。两小时目标已
 
 - [编译和离线测试](docs/BUILD.md) · [v1.0.0 发布说明](CHANGELOG.md) · [第三方来源](THIRD_PARTY_NOTICES.md)
 - 构建基础来自 [r-mod](https://github.com/WhiteAvocad0/r-mod) 和 Magic Lantern 社区。长录研究参考了 [EOS R / R6 项目](https://github.com/simoneluconi/magiclantern-eosr)，项目组织参考 [Nikon Z Astro Firmware](https://github.com/sedirk/nikon-z-astro-firmware)。
-- 本项目代码按 [GPL-2.0-or-later](LICENSE) 发布。Canon、EOS 及相关商标归各自权利人所有。本项目与佳能无隶属或背书关系。
+- 本项目代码按 [GPL-3.0-or-later](LICENSE) 发布。Canon、EOS 及相关商标归各自权利人所有。本项目与佳能无隶属或背书关系。

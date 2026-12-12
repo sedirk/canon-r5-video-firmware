@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later
+/* SPDX-License-Identifier: GPL-3.0-or-later
  * Single native MP4, ordinary Full HD AVC and stereo PCM. Storage, encoder,
  * temperature, power, manual stop and all native errors retain their handlers.
  */

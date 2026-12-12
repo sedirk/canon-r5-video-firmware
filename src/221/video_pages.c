@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later
+/* SPDX-License-Identifier: GPL-3.0-or-later
  * Derived from r-mod feature_pages.c.
  * The first page contains only the upstream two-core synchronization hook.
  */

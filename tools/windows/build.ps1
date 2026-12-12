@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Windows PowerShell 5.1 or PowerShell 7. No SDK downloads or browser launch.
 [CmdletBinding()]
 param([Parameter(Mandatory=$true)][string]$OutPath)

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Exercise linked single-file recording policies using synthetic Canon MP4 writer state."""
 from struct import pack
 

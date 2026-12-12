@@ -1,6 +1,8 @@
 # Third-party notices · 第三方来源
 
-This software is released under the GNU General Public License, version 2 or any later version (GPL-2.0-or-later). See [LICENSE](LICENSE). Copyright in contributions remains with their respective authors. No warranty is offered.
+This software is released under the GNU General Public License, version 3 or any later version (GPL-3.0-or-later). See [LICENSE](LICENSE). Copyright in contributions remains with their respective authors. No warranty is offered.
+
+We use the option to follow GPLv3 provided by the upstream licenses. The original notices and license choices for the upstream files remain intact.
 
 ## Source included in this release
 
@@ -16,4 +18,4 @@ The build uses locally supplied LLVM, Python, Unicorn and optionally the Windows
 
 Canon and EOS are trademarks of their respective owners. No proprietary ROM dump, .FIR update, complete camera boot file or private footage is distributed. The project license does not grant rights to Canon firmware. Use your own lawfully obtained input and keep the output private.
 
-本项目使用 GPL-2.0-or-later。上游版本及归属见上文。这里只提供项目源码、扩展代码、校验数据和工具，不附带佳能固件、用户转储、完整启动镜像或私人原片。
+本项目采用 GPL-3.0-or-later。上游组件允许选择较新版本的 GPL，原始许可和署名均保留。这里只提供项目源码、扩展代码、校验数据和工具，不附带佳能固件、用户转储、完整启动镜像或私人原片。

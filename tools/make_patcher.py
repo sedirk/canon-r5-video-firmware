@@ -1,7 +1,8 @@
 """Export the GPL code sections only. Always leave the 4096-byte camera page out."""
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 import argparse
 import base64
+import html
 import json
 from pathlib import Path
 
@@ -58,8 +59,11 @@ def describe(build, data):
 def render(spec, parts):
     source = (ROOT/"ui/engine.js").read_text(encoding="utf-8")
     template = (ROOT/"ui/patcher.template.html").read_text(encoding="utf-8")
-    b.require(template.count("/*__EOS_ENGINE__*/") == 1 and source.count("/*__RECIPE__*/") == 1,
+    b.require(template.count("/*__EOS_ENGINE__*/") == 1 and source.count("/*__RECIPE__*/") == 1
+              and template.count("__GPL_TEXT__") == 1,
               "Unexpected template")
+    license_text = (ROOT/"LICENSE").read_text(encoding="utf-8")
+    template = template.replace("__GPL_TEXT__", html.escape(license_text, quote=False))
     packed = json.dumps(dict(spec=spec,segments=parts),separators=(",",":"))
     code = source.replace("/*__RECIPE__*/",packed)
     return template.replace("/*__EOS_ENGINE__*/",code).encode("utf-8")

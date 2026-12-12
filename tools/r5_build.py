@@ -1,5 +1,5 @@
 """Build local EOS R5 2.2.1 RAM experiments. No raw media or installation API."""
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Public v1.0.0: pinned vendored sources, one profile and an exact-output check.
 from __future__ import annotations
 import argparse

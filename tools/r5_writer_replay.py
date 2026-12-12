@@ -1,5 +1,5 @@
 """Replay the native MP4 cut and sample-table reset without file I/O."""
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 from r5_build import require
 
 
